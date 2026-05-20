@@ -6,7 +6,17 @@ const DATA_DIR = path.join(__dirname, '..', 'data');
 fs.mkdirSync(DATA_DIR, { recursive: true });
 
 const DB_FILE = path.join(DATA_DIR, 'setlist.db').replace(/\\/g, '/');
-const defaultUrl = process.env.TURSO_DATABASE_URL || `file:${DB_FILE}`;
+const isVercel = process.env.VERCEL === '1';
+
+function resolveDatabaseUrl() {
+  if (process.env.TURSO_DATABASE_URL) return process.env.TURSO_DATABASE_URL;
+  if (isVercel) {
+    throw new Error(
+      'Configure TURSO_DATABASE_URL e TURSO_AUTH_TOKEN nas variáveis de ambiente da Vercel (Turso).'
+    );
+  }
+  return `file:${DB_FILE}`;
+}
 
 let client;
 let schemaReady = false;
@@ -14,7 +24,7 @@ let schemaReady = false;
 function getClient() {
   if (!client) {
     client = createClient({
-      url: defaultUrl,
+      url: resolveDatabaseUrl(),
       authToken: process.env.TURSO_AUTH_TOKEN || undefined,
     });
   }
