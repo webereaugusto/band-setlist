@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Band Setlist 🎸</title>
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+
+<div id="header" style="display:none">
+  <h1>🎸 Band <span>Setlist</span></h1>
+  <div id="progress-bar-wrap"><div id="progress-bar" style="width:0%"></div></div>
+  <div id="header-stats"></div>
+  <button id="btn-theme" title="Alternar tema">🌙</button>
+</div>
+
+<nav id="app-nav" style="display:none">
+  <button type="button" class="nav-btn" data-nav="panel">🏠 Painel</button>
+  <button type="button" class="nav-btn" data-nav="picker">🎸 Picker</button>
+  <button type="button" class="nav-btn" data-nav="consenso">🤝 Consenso</button>
+  <button type="button" class="nav-btn" data-nav="bloqueadas">🚫 Bloqueadas</button>
+</nav>
+
+<div id="server-warn"></div>
+
+<section id="route-home" class="route page active">
+  <h2>Band Setlist</h2>
+  <p class="sub">Escolham músicas juntos: cada integrante marca o catálogo e vocês veem o consenso em tempo real.</p>
+  <button type="button" class="btn-lg primary" id="btn-go-create">＋ Criar banda</button>
+  <button type="button" class="btn-lg ghost" id="btn-go-join">🔗 Entrar com código</button>
+</section>
+
+<section id="route-criar" class="route page">
+  <h2>Criar banda</h2>
+  <p class="sub">Você recebe um código de 6 letras para convidar a galera.</p>
+  <form id="form-create">
+    <div class="form-group">
+      <label for="create-band-name">Nome da banda</label>
+      <input type="text" id="create-band-name" required placeholder="Ex: Os Trovadores">
+    </div>
+    <div class="form-group">
+      <label for="create-admin-name">Seu nome (admin)</label>
+      <input type="text" id="create-admin-name" required placeholder="Ex: Weber">
+    </div>
+    <label style="font-size:12px;color:var(--text2);font-weight:600">Outros integrantes</label>
+    <div id="create-members-list"></div>
+    <button type="button" class="bbar-btn" id="btn-add-member" style="margin:8px 0 16px">＋ Adicionar integrante</button>
+    <button type="submit" class="btn-lg primary">Criar banda</button>
+  </form>
+</section>
+
+<section id="route-entrar" class="route page">
+  <h2 id="join-title">Entrar na banda</h2>
+  <p class="sub" id="join-sub">Passo 1: digite o código que a banda compartilhou.</p>
+  <form id="form-join" class="join-code-form">
+    <div class="form-group">
+      <label for="join-code">Código da banda</label>
+      <input type="text" id="join-code" maxlength="6" required placeholder="Ex: K7M2XP" style="text-transform:uppercase;letter-spacing:3px;font-size:18px;text-align:center">
+    </div>
+    <button type="submit" class="btn-lg primary">Buscar banda</button>
+  </form>
+  <div id="join-members" class="join-members-wrap" hidden></div>
+</section>
+
+<section id="route-panel" class="route page">
+  <div id="panel-content"></div>
+</section>
+
+<section id="route-picker" class="route">
+  <div id="picker-user-bar"></div>
+  <div id="toolbar">
+    <input type="text" id="search" placeholder="Buscar música ou artista…">
+    <div class="tabs" id="filter-tabs"></div>
+    <select id="sort-select">
+      <option value="pos">↕ Posição</option>
+      <option value="title">↕ Título A–Z</option>
+      <option value="artist">↕ Artista A–Z</option>
+      <option value="status">↕ Status</option>
+      <option value="unrated">↕ Pendentes primeiro</option>
+    </select>
+    <button type="button" id="quick-mode-btn">⚡ Modo Rápido</button>
+  </div>
+  <div id="kbd-hints">
+    <span>Atalhos:</span>
+    <span><kbd>E</kbd> escolhida</span>
+    <span><kbd>T</kbd> talvez</span>
+    <span><kbd>J</kbd> jamais</span>
+    <span><kbd>N</kbd> nota</span>
+  </div>
+  <div id="main">
+    <div id="list-header">
+      <div class="lh-pos">#</div>
+      <div class="lh-info">Música / Artista</div>
+      <div class="lh-status">Status</div>
+      <div class="lh-actions">Avaliar</div>
+    </div>
+    <div id="list-wrap"></div>
+    <div id="pager"></div>
+  </div>
+  <div id="bottom-bar">
+    <button class="bbar-btn" id="undo-btn">↩ Desfazer</button>
+  </div>
+</section>
+
+<section id="route-consensus" class="route app-view">
+  <h2 style="font-size:18px;font-weight:700;padding:16px 20px 4px;margin:0">Consenso da banda</h2>
+  <p class="blocked-intro" style="padding:0 20px">Match = mesma música escolhida por 2 ou mais integrantes (✓ ou ?).</p>
+  <div class="view-toolbar" style="padding:12px 20px">
+    <label>Integrante</label>
+    <select id="consensus-member-filter"><option value="all">Todos</option></select>
+    <label>Status</label>
+    <select id="consensus-status-filter">
+      <option value="e">Só escolhidas (✓)</option>
+      <option value="t">Só talvez (?)</option>
+      <option value="et" selected>Escolhidas + talvez</option>
+    </select>
+    <label><input type="checkbox" id="consensus-match-only"> Só matches</label>
+    <input type="text" id="consensus-search" placeholder="Buscar…" style="flex:1;min-width:160px">
+    <button type="button" class="bbar-btn" id="consensus-refresh">↻ Atualizar</button>
+  </div>
+  <div id="consensus-summary" style="padding:0 20px"></div>
+  <div id="consensus-list" style="padding:0 20px 100px"></div>
+</section>
+
+<section id="route-blocked" class="route app-view">
+  <h2 style="font-size:18px;font-weight:700;padding:16px 20px 4px;margin:0">Artistas bloqueados</h2>
+  <p class="blocked-intro" style="padding:0 20px">Bloqueio vale para toda a banda (Picker e Consenso).</p>
+  <div class="view-toolbar" style="padding:12px 20px">
+    <input type="text" id="blocked-search" placeholder="Buscar artista para bloquear…" style="flex:1">
+  </div>
+  <div class="blocked-grid" style="padding:0 20px 100px">
+    <div class="blocked-panel">
+      <h3>Bloquear artista</h3>
+      <div id="blocked-picker" class="hide-picker"></div>
+    </div>
+    <div class="blocked-panel">
+      <h3>Bloqueados (<span id="blocked-count">0</span>)</h3>
+      <div id="blocked-artists-list" class="hide-blocked"></div>
+    </div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="note-overlay">
+  <div class="modal" id="note-modal">
+    <button class="modal-close" id="close-note">✕</button>
+    <h2>📝 Nota</h2>
+    <div class="sub" id="note-song-label"></div>
+    <textarea id="note-input" placeholder="Observação…"></textarea>
+    <div class="modal-actions">
+      <button class="btn-danger" id="clear-note">Remover</button>
+      <button class="btn-ghost" id="cancel-note">Cancelar</button>
+      <button class="btn-primary" id="save-note">Salvar</button>
+    </div>
+  </div>
+</div>
+
+<div id="quick-overlay">
+  <div id="quick-card">
+    <div id="quick-pos"></div>
+    <div id="quick-progress"></div>
+    <div id="quick-title"></div>
+    <div id="quick-artist"></div>
+    <div id="quick-btns">
+      <button class="qbtn e" id="qbtn-e"><span>✓</span>E</button>
+      <button class="qbtn t" id="qbtn-t"><span>?</span>T</button>
+      <button class="qbtn j" id="qbtn-j"><span>✗</span>J</button>
+    </div>
+    <div id="quick-hint">Teclas: <kbd>E</kbd> · <kbd>T</kbd> · <kbd>J</kbd> · <kbd>Esc</kbd> sair</div>
+    <button type="button" id="quick-close">✕ Fechar modo rápido</button>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script src="/js/api.js"></script>
+<script src="/js/session.js"></script>
+<script src="/js/util.js"></script>
+<script src="/js/picker.js"></script>
+<script src="/js/consensus.js"></script>
+<script src="/js/blocked.js"></script>
+<script src="/js/app.js"></script>
+</body>
+</html>

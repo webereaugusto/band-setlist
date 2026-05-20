@@ -1,0 +1,20 @@
+{
+  "name": "band-setlist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Setlist colaborativo por banda — código de convite e consenso de músicas",
+  "scripts": {
+    "start": "node server/index.js",
+    "migrate": "node scripts/migrate-from-setlist.js",
+    "init-db": "node scripts/init-turso.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.14.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "serverless-http": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,4977 @@
+{
+  "id": "default",
+  "name": "Lista completa",
+  "description": "Catálogo extraído do Cifra Club — Mais acessadas Rock",
+  "source": "https://www.cifraclub.com.br/mais-acessadas/rock/",
+  "extractedAt": "2026-05-19T20:55:20.455Z",
+  "songs": [
+    {
+      "pos": 1,
+      "title": "Tempo Perdido",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/tempo-perdido/"
+    },
+    {
+      "pos": 2,
+      "title": "Bohemian Rhapsody",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/bohemian-rhapsody/"
+    },
+    {
+      "pos": 3,
+      "title": "Let It Be",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/let-it-be/"
+    },
+    {
+      "pos": 4,
+      "title": "Proibida Pra Mim",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/proibida-pra-mim/"
+    },
+    {
+      "pos": 5,
+      "title": "Sweet Child O' Mine",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/sweet-child-omine/"
+    },
+    {
+      "pos": 6,
+      "title": "Céu Azul",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/ceu-azul/"
+    },
+    {
+      "pos": 7,
+      "title": "Aonde Quer Que Eu Vá",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/aonde-quer-que-eu-va/"
+    },
+    {
+      "pos": 8,
+      "title": "Só Os Loucos Sabem",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/so-os-loucos-sabem/"
+    },
+    {
+      "pos": 9,
+      "title": "Hotel California",
+      "artist": "Eagles",
+      "url": "https://www.cifraclub.com.br/the-eagles/hotel-california/"
+    },
+    {
+      "pos": 10,
+      "title": "Iris",
+      "artist": "Goo Goo Dolls",
+      "url": "https://www.cifraclub.com.br/goo-goo-dolls/iris/"
+    },
+    {
+      "pos": 11,
+      "title": "Malandragem",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/malandragem/"
+    },
+    {
+      "pos": 12,
+      "title": "Wish You Were Here",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/wish-you-were-here/"
+    },
+    {
+      "pos": 13,
+      "title": "Yesterday",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/yesterday/"
+    },
+    {
+      "pos": 14,
+      "title": "Só Hoje",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/so-hoje/"
+    },
+    {
+      "pos": 15,
+      "title": "Pais e Filhos",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/pais-filhos/"
+    },
+    {
+      "pos": 16,
+      "title": "Primeiros Erros",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/primeiros-erros/"
+    },
+    {
+      "pos": 17,
+      "title": "Wonderwall",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/wonderwall/"
+    },
+    {
+      "pos": 18,
+      "title": "Exagerado",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/exagerado/"
+    },
+    {
+      "pos": 19,
+      "title": "Como Eu Quero",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/como-eu-quero/"
+    },
+    {
+      "pos": 20,
+      "title": "Can't Help Falling In Love",
+      "artist": "Elvis Presley",
+      "url": "https://www.cifraclub.com.br/elvis-presley/cant-help-falling-in-love/"
+    },
+    {
+      "pos": 21,
+      "title": "Yellow",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/yellow/"
+    },
+    {
+      "pos": 22,
+      "title": "Basket Case",
+      "artist": "Green Day",
+      "url": "https://www.cifraclub.com.br/green-day/basket-case/"
+    },
+    {
+      "pos": 23,
+      "title": "Resposta",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/resposta/"
+    },
+    {
+      "pos": 24,
+      "title": "Hey Jude",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/hey-jude/"
+    },
+    {
+      "pos": 25,
+      "title": "Na Sua Estante",
+      "artist": "Pitty",
+      "url": "https://www.cifraclub.com.br/pitty/na-sua-estante/"
+    },
+    {
+      "pos": 26,
+      "title": "Anjos",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/anjos/"
+    },
+    {
+      "pos": 27,
+      "title": "November Rain",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/november-rain/"
+    },
+    {
+      "pos": 28,
+      "title": "O Segundo Sol",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/o-segundo-sol/"
+    },
+    {
+      "pos": 29,
+      "title": "Metamorfose Ambulante",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/metamorfose-ambulante/"
+    },
+    {
+      "pos": 30,
+      "title": "Have You Ever Seen The Rain",
+      "artist": "Creedence Clearwater Revival",
+      "url": "https://www.cifraclub.com.br/creedence-clearwater-revival/have-you-ever-seen-the-rain/"
+    },
+    {
+      "pos": 31,
+      "title": "Cowboy Fora da Lei",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/cowboy-fora-da-lei/"
+    },
+    {
+      "pos": 32,
+      "title": "Esperando Na Janela",
+      "artist": "Cogumelo Plutão",
+      "url": "https://www.cifraclub.com.br/cogumelo-plutao/esperando-na-janela/"
+    },
+    {
+      "pos": 33,
+      "title": "Meu Erro",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/meu-erro/"
+    },
+    {
+      "pos": 34,
+      "title": "Acima do Sol",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/acima-do-sol/"
+    },
+    {
+      "pos": 35,
+      "title": "Flaca",
+      "artist": "Andrés Calamaro",
+      "url": "https://www.cifraclub.com.br/andres-calamaro/flaca/"
+    },
+    {
+      "pos": 36,
+      "title": "Preciso Dizer Que Eu Te Amo",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/eu-preciso-dizer-que-eu-te-amo/"
+    },
+    {
+      "pos": 37,
+      "title": "Lanterna Dos Afogados",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/lanterna-dos-afogados/"
+    },
+    {
+      "pos": 38,
+      "title": "À Sua Maneira",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/a-sua-maneira/"
+    },
+    {
+      "pos": 39,
+      "title": "Quase Sem Querer",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/quase-sem-quere/"
+    },
+    {
+      "pos": 40,
+      "title": "Epitáfio",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/epitafio/"
+    },
+    {
+      "pos": 41,
+      "title": "O Sol",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/o-sol/"
+    },
+    {
+      "pos": 42,
+      "title": "O Astronauta de Mármore",
+      "artist": "Nenhum de Nós",
+      "url": "https://www.cifraclub.com.br/nenhum-de-nos/o-astronauta-de-marmore/"
+    },
+    {
+      "pos": 43,
+      "title": "Maluco Beleza",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/maluco-beleza/"
+    },
+    {
+      "pos": 44,
+      "title": "Será",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/sera/"
+    },
+    {
+      "pos": 45,
+      "title": "Como Tudo Deve Ser",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/como-tudo-deve-ser/"
+    },
+    {
+      "pos": 46,
+      "title": "Vamos Fugir",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/vamos-fugir/"
+    },
+    {
+      "pos": 47,
+      "title": "Sparks",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/sparks/"
+    },
+    {
+      "pos": 48,
+      "title": "Apenas Mais Uma de Amor",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/apenas-mais-uma-de-amor/"
+    },
+    {
+      "pos": 49,
+      "title": "Mulher de Fases",
+      "artist": "Raimundos",
+      "url": "https://www.cifraclub.com.br/raimundos/mulher-de-fases/"
+    },
+    {
+      "pos": 50,
+      "title": "Carla",
+      "artist": "LS Jack",
+      "url": "https://www.cifraclub.com.br/ls-jack/carla/"
+    },
+    {
+      "pos": 51,
+      "title": "Everlong",
+      "artist": "Foo Fighters",
+      "url": "https://www.cifraclub.com.br/foo-fighters/everlong/"
+    },
+    {
+      "pos": 52,
+      "title": "Lugar Ao Sol",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/lugar-ao-sol/"
+    },
+    {
+      "pos": 53,
+      "title": "Eduardo e Mônica",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/eduardo-monica/"
+    },
+    {
+      "pos": 54,
+      "title": "Medo da Chuva",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/medo-da-chuva/"
+    },
+    {
+      "pos": 55,
+      "title": "Patience",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/patience/"
+    },
+    {
+      "pos": 56,
+      "title": "Codinome Beija-Flor",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/codinome-beija-flor/"
+    },
+    {
+      "pos": 57,
+      "title": "Cedo Ou Tarde",
+      "artist": "NX Zero",
+      "url": "https://www.cifraclub.com.br/nx-zero/cedo-ou-tarde/"
+    },
+    {
+      "pos": 58,
+      "title": "Don't Cry",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/dont-cry/"
+    },
+    {
+      "pos": 59,
+      "title": "Knockin' On Heaven's Door",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/knocking-on-heavens-door/"
+    },
+    {
+      "pos": 60,
+      "title": "The Scientist",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/the-scientist/"
+    },
+    {
+      "pos": 61,
+      "title": "More Than Words",
+      "artist": "Extreme",
+      "url": "https://www.cifraclub.com.br/extreme/more-than-words/"
+    },
+    {
+      "pos": 62,
+      "title": "Tente Outra Vez",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/tente-outra-vez/"
+    },
+    {
+      "pos": 63,
+      "title": "Don't Look Back In Anger",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/dont-look-back-in-anger/"
+    },
+    {
+      "pos": 64,
+      "title": "Era Um Garoto Que Como Eu Amava Os Beatles e Os Rolling Stones",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/era-um-garoto-que-como-eu-amava-os-beatles-e-os-roling-stones/"
+    },
+    {
+      "pos": 65,
+      "title": "Something",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/something/"
+    },
+    {
+      "pos": 66,
+      "title": "Lamento Boliviano",
+      "artist": "Los Enanitos Verdes",
+      "url": "https://www.cifraclub.com.br/enanitos-verdes/lamento-boliviano/"
+    },
+    {
+      "pos": 67,
+      "title": "Stairway To Heaven",
+      "artist": "Led Zeppelin",
+      "url": "https://www.cifraclub.com.br/led-zeppelin/stairway-to-heaven/"
+    },
+    {
+      "pos": 68,
+      "title": "Vou Deixar",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/vou-deixar/"
+    },
+    {
+      "pos": 69,
+      "title": "Ovelha Negra",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/ovelha-negra/"
+    },
+    {
+      "pos": 70,
+      "title": "É Preciso Saber Viver",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/e-preciso-saber-viver/"
+    },
+    {
+      "pos": 71,
+      "title": "Pescador de Ilusões",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/pescador-de-ilusoes/"
+    },
+    {
+      "pos": 72,
+      "title": "Me Encontra",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/me-encontra/"
+    },
+    {
+      "pos": 73,
+      "title": "Olhos Certos",
+      "artist": "Detonautas",
+      "url": "https://www.cifraclub.com.br/detonautas/olhos-certos/"
+    },
+    {
+      "pos": 74,
+      "title": "Índios",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/indios/"
+    },
+    {
+      "pos": 75,
+      "title": "Sultans of Swing",
+      "artist": "Dire Straits",
+      "url": "https://www.cifraclub.com.br/dire-straits/sultans-of-swing/"
+    },
+    {
+      "pos": 76,
+      "title": "Whisky A Go Go",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/whisky-go-go/"
+    },
+    {
+      "pos": 77,
+      "title": "Hoje a Noite Não Tem Luar",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/hoje-noite-nao-tem-luar/"
+    },
+    {
+      "pos": 78,
+      "title": "Equalize",
+      "artist": "Pitty",
+      "url": "https://www.cifraclub.com.br/pitty/equalize/"
+    },
+    {
+      "pos": 79,
+      "title": "Mania de Você",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/mania-de-voce/"
+    },
+    {
+      "pos": 80,
+      "title": "Ainda É Cedo",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/ainda-cedo/"
+    },
+    {
+      "pos": 81,
+      "title": "Gita",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/gita/"
+    },
+    {
+      "pos": 82,
+      "title": "Dois Rios",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/dois-rios/"
+    },
+    {
+      "pos": 83,
+      "title": "Vento No Litoral",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/vento-no-litoral/"
+    },
+    {
+      "pos": 84,
+      "title": "Love of My Life",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/love-of-my-life/"
+    },
+    {
+      "pos": 85,
+      "title": "Anjos",
+      "artist": "VENERE VAI VENUS",
+      "url": "https://www.cifraclub.com.br/venere-vai-venus/anjos/"
+    },
+    {
+      "pos": 86,
+      "title": "3x4",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/3x4/"
+    },
+    {
+      "pos": 87,
+      "title": "Dias de Luta, Dias de Glória",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/dias-de-luta-dias-de-gloria/"
+    },
+    {
+      "pos": 88,
+      "title": "Dias Melhores",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/dias-melhores/"
+    },
+    {
+      "pos": 89,
+      "title": "Sutilmente",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/sutilmente/"
+    },
+    {
+      "pos": 90,
+      "title": "Pra Ser Sincero",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/pra-ser-sincero/"
+    },
+    {
+      "pos": 91,
+      "title": "Tempos Modernos",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/tempos-modernos/"
+    },
+    {
+      "pos": 92,
+      "title": "Heaven",
+      "artist": "Bryan Adams",
+      "url": "https://www.cifraclub.com.br/bryan-adams/heaven/"
+    },
+    {
+      "pos": 93,
+      "title": "Sem Radar",
+      "artist": "LS Jack",
+      "url": "https://www.cifraclub.com.br/ls-jack/sem-radar/"
+    },
+    {
+      "pos": 94,
+      "title": "Infinita Highway",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/infinita-highway-/"
+    },
+    {
+      "pos": 95,
+      "title": "Ainda Gosto Dela",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/ainda-gosto-dela/"
+    },
+    {
+      "pos": 96,
+      "title": "Por Enquanto",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/por-enquanto/"
+    },
+    {
+      "pos": 97,
+      "title": "Pelados Em Santos",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/pelados-em-santos/"
+    },
+    {
+      "pos": 98,
+      "title": "I Don't Want To Talk About It",
+      "artist": "Rod Stewart",
+      "url": "https://www.cifraclub.com.br/rod-stewart/i-dont-want-to-talk-about-it/"
+    },
+    {
+      "pos": 99,
+      "title": "How Deep Is Your Love",
+      "artist": "Bee Gees",
+      "url": "https://www.cifraclub.com.br/bee-gees/how-deep-is-your-love/"
+    },
+    {
+      "pos": 100,
+      "title": "Volta Pra Mim",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/volta-pra-mim/"
+    },
+    {
+      "pos": 101,
+      "title": "Segredos",
+      "artist": "Frejat",
+      "url": "https://www.cifraclub.com.br/frejat/segredos/"
+    },
+    {
+      "pos": 102,
+      "title": "Fácil",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/facil/"
+    },
+    {
+      "pos": 103,
+      "title": "Eyes without a face",
+      "artist": "Billy Idol",
+      "url": "https://www.cifraclub.com.br/billy-idol/eyes-without-face/"
+    },
+    {
+      "pos": 104,
+      "title": "Razões e Emoções",
+      "artist": "NX Zero",
+      "url": "https://www.cifraclub.com.br/nx-zero/razoes-emocoes/"
+    },
+    {
+      "pos": 105,
+      "title": "Zóio de Lula",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/zoio-de-lula/"
+    },
+    {
+      "pos": 106,
+      "title": "Blackbird",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/blackbird/"
+    },
+    {
+      "pos": 107,
+      "title": "Faroeste Caboclo",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/faroeste-caboclo/"
+    },
+    {
+      "pos": 108,
+      "title": "La Camisa Negra",
+      "artist": "Juanes",
+      "url": "https://www.cifraclub.com.br/juanes/la-camisa-negra/"
+    },
+    {
+      "pos": 109,
+      "title": "Refrão de Bolero",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/refrao-de-bolero/"
+    },
+    {
+      "pos": 110,
+      "title": "Here Comes The Sun",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/here-comes-the-sun-483/"
+    },
+    {
+      "pos": 111,
+      "title": "Amor Pra Recomeçar",
+      "artist": "Frejat",
+      "url": "https://www.cifraclub.com.br/frejat/amor-pra-recomecar/"
+    },
+    {
+      "pos": 112,
+      "title": "Viva La Vida",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/viva-la-vida/"
+    },
+    {
+      "pos": 113,
+      "title": "Palavras Ao Vento",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/palavras-ao-vento/"
+    },
+    {
+      "pos": 114,
+      "title": "Lágrimas e Chuva",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/lagrimas-chuva/"
+    },
+    {
+      "pos": 115,
+      "title": "Por Você",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/por-voce/"
+    },
+    {
+      "pos": 116,
+      "title": "Terra de Gigantes",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/terra-de-gigantes/"
+    },
+    {
+      "pos": 117,
+      "title": "Simple Man",
+      "artist": "Lynyrd Skynyrd",
+      "url": "https://www.cifraclub.com.br/lynyrd-skynyrd/simple-man/"
+    },
+    {
+      "pos": 118,
+      "title": "Meu amigo Pedro",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/meu-amigo-pedro/"
+    },
+    {
+      "pos": 119,
+      "title": "The Only Exception",
+      "artist": "Paramore",
+      "url": "https://www.cifraclub.com.br/paramore/the-only-exception/"
+    },
+    {
+      "pos": 120,
+      "title": "Do Seu Lado",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/do-seu-lado/"
+    },
+    {
+      "pos": 121,
+      "title": "Que País É Este",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/que-pais-e-esse/"
+    },
+    {
+      "pos": 122,
+      "title": "En El Muelle de San Blas",
+      "artist": "Maná",
+      "url": "https://www.cifraclub.com.br/mana/en-el-muelle-de-san-blas/"
+    },
+    {
+      "pos": 123,
+      "title": "Dust In The Wind",
+      "artist": "Kansas",
+      "url": "https://www.cifraclub.com.br/kansas/dust-in-the-wind/"
+    },
+    {
+      "pos": 124,
+      "title": "Eu Sei",
+      "artist": "Papas da Língua",
+      "url": "https://www.cifraclub.com.br/papas-na-lingua/eu-sei/"
+    },
+    {
+      "pos": 125,
+      "title": "Toda Forma de Amor",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/toda-forma-de-amor/"
+    },
+    {
+      "pos": 126,
+      "title": "Vienna",
+      "artist": "Billy Joel",
+      "url": "https://www.cifraclub.com.br/billy-joel/vienna/"
+    },
+    {
+      "pos": 127,
+      "title": "Mil Horas",
+      "artist": "Los Abuelos de La Nada",
+      "url": "https://www.cifraclub.com.br/los-abuelos-de-la-nada/mil-horas/"
+    },
+    {
+      "pos": 128,
+      "title": "O Tempo Não Para",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/o-tempo-nao-para/"
+    },
+    {
+      "pos": 129,
+      "title": "Por Mil Noches",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/por-mil-noches/"
+    },
+    {
+      "pos": 130,
+      "title": "Há Tempos",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/ha-tempos/"
+    },
+    {
+      "pos": 131,
+      "title": "Tudo Que Vai",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/tudo-que-vai/"
+    },
+    {
+      "pos": 132,
+      "title": "Pensamientos",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/pensamientos/"
+    },
+    {
+      "pos": 133,
+      "title": "Eu Sei",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/eu-sei/"
+    },
+    {
+      "pos": 134,
+      "title": "And I Love Her",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/and-i-love-her/"
+    },
+    {
+      "pos": 135,
+      "title": "Meu Novo Mundo",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/meu-novo-mundo/"
+    },
+    {
+      "pos": 136,
+      "title": "Lover, You Should've Come Over",
+      "artist": "Jeff Buckley",
+      "url": "https://www.cifraclub.com.br/jeff-buckley/lover-you-shouldve-come-over/"
+    },
+    {
+      "pos": 137,
+      "title": "La Flaca",
+      "artist": "Jarabe de Palo",
+      "url": "https://www.cifraclub.com.br/jarabe-de-palo/la-flaca/"
+    },
+    {
+      "pos": 138,
+      "title": "Ela Vai Voltar (Todos Os Defeitos de Uma Mulher Perfeita)",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/ela-vai-voltar/"
+    },
+    {
+      "pos": 139,
+      "title": "Stop Crying Your Heart Out",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/stop-crying-your-heart-out/"
+    },
+    {
+      "pos": 140,
+      "title": "I Don't Want To Miss A Thing",
+      "artist": "Aerosmith",
+      "url": "https://www.cifraclub.com.br/aerosmith/i-dont-wanna-miss-thing/"
+    },
+    {
+      "pos": 141,
+      "title": "While My Guitar Gently Weeps",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/while-my-guitar-gently-weeps/"
+    },
+    {
+      "pos": 142,
+      "title": "Dois",
+      "artist": "Paulo Ricardo",
+      "url": "https://www.cifraclub.com.br/paulo-ricardo/dois/"
+    },
+    {
+      "pos": 143,
+      "title": "Vapor Barato",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/vapor-barato/"
+    },
+    {
+      "pos": 144,
+      "title": "Teatro Dos Vampiros",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/o-teatro-dos-vampiros/"
+    },
+    {
+      "pos": 145,
+      "title": "In My Life",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/in-my-life/"
+    },
+    {
+      "pos": 146,
+      "title": "Don't Let Me Down",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/dont-let-me-down/"
+    },
+    {
+      "pos": 147,
+      "title": "With Or Without You",
+      "artist": "U2",
+      "url": "https://www.cifraclub.com.br/u2/with-or-without-you/"
+    },
+    {
+      "pos": 148,
+      "title": "Um Certo Alguém",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/um-certo-alguem/"
+    },
+    {
+      "pos": 149,
+      "title": "Boulevard Of Broken Dreams",
+      "artist": "Green Day",
+      "url": "https://www.cifraclub.com.br/green-day/boulevard-of-broken-dreams/"
+    },
+    {
+      "pos": 150,
+      "title": "O Papa É Pop",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/o-papa-pop/"
+    },
+    {
+      "pos": 151,
+      "title": "Levo Comigo",
+      "artist": "Restart",
+      "url": "https://www.cifraclub.com.br/restart/levo-comigo/"
+    },
+    {
+      "pos": 152,
+      "title": "Comfortably Numb",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/comfortably-numb/"
+    },
+    {
+      "pos": 153,
+      "title": "Dona",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/dona/"
+    },
+    {
+      "pos": 154,
+      "title": "Tu Cárcel",
+      "artist": "Los Enanitos Verdes",
+      "url": "https://www.cifraclub.com.br/enanitos-verdes/tu-carcel/"
+    },
+    {
+      "pos": 155,
+      "title": "Time",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/time/"
+    },
+    {
+      "pos": 156,
+      "title": "Always",
+      "artist": "Bon Jovi",
+      "url": "https://www.cifraclub.com.br/bon-jovi/always/"
+    },
+    {
+      "pos": 157,
+      "title": "Camila, Camila",
+      "artist": "Nenhum de Nós",
+      "url": "https://www.cifraclub.com.br/nenhum-de-nos/camila/"
+    },
+    {
+      "pos": 158,
+      "title": "My Hero",
+      "artist": "Foo Fighters",
+      "url": "https://www.cifraclub.com.br/foo-fighters/my-hero/"
+    },
+    {
+      "pos": 159,
+      "title": "Linda Demais",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/linda-demais/"
+    },
+    {
+      "pos": 160,
+      "title": "Nunca Quise",
+      "artist": "Intoxicados",
+      "url": "https://www.cifraclub.com.br/intoxicados/nunca-quise/"
+    },
+    {
+      "pos": 161,
+      "title": "Robocop Gay",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/robocop-gay/"
+    },
+    {
+      "pos": 162,
+      "title": "De Música Ligera",
+      "artist": "Soda Stereo",
+      "url": "https://www.cifraclub.com.br/soda-stereo/de-musica-ligera/"
+    },
+    {
+      "pos": 163,
+      "title": "A Mais Pedida",
+      "artist": "Raimundos",
+      "url": "https://www.cifraclub.com.br/raimundos/a-mais-pedida/"
+    },
+    {
+      "pos": 164,
+      "title": "Back In Black",
+      "artist": "AC/DC",
+      "url": "https://www.cifraclub.com.br/ac-dc/back-in-black/"
+    },
+    {
+      "pos": 165,
+      "title": "Somos Quem Podemos Ser",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/somos-quem-podemos-ser/"
+    },
+    {
+      "pos": 166,
+      "title": "Livin' On A Prayer",
+      "artist": "Bon Jovi",
+      "url": "https://www.cifraclub.com.br/bon-jovi/livin-on-prayer/"
+    },
+    {
+      "pos": 167,
+      "title": "Suspicious Minds",
+      "artist": "Elvis Presley",
+      "url": "https://www.cifraclub.com.br/elvis-presley/suspicious-minds/"
+    },
+    {
+      "pos": 168,
+      "title": "Vira-Vira",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/vira-vira-/"
+    },
+    {
+      "pos": 169,
+      "title": "Stand By Me",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/stand-by-me/"
+    },
+    {
+      "pos": 170,
+      "title": "Sapato Velho",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/sapato-velho/"
+    },
+    {
+      "pos": 171,
+      "title": "Na Rua, Na Chuva, Na Fazenda",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/na-rua-na-chuva-na-fazenda/"
+    },
+    {
+      "pos": 172,
+      "title": "All My Loving",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/all-my-loving/"
+    },
+    {
+      "pos": 173,
+      "title": "Como Uma Onda",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/como-uma-onda/"
+    },
+    {
+      "pos": 174,
+      "title": "Kiss Me",
+      "artist": "Sixpence None The Richer",
+      "url": "https://www.cifraclub.com.br/sixpence-none-the-richer/kiss-me/"
+    },
+    {
+      "pos": 175,
+      "title": "Dom Quixote",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/dom-quixote/"
+    },
+    {
+      "pos": 176,
+      "title": "Quando o Sol Bater Na Janela do Teu Quarto",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/quando-sol-bater-na-janela-do-seu-quarto/"
+    },
+    {
+      "pos": 177,
+      "title": "Bete Balanço",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/bete-balanco/"
+    },
+    {
+      "pos": 178,
+      "title": "Não Olhe Pra Trás",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/nao-olhe-pra-tras/"
+    },
+    {
+      "pos": 179,
+      "title": "Fix You",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/fix-you/"
+    },
+    {
+      "pos": 180,
+      "title": "Natasha",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/natasha/"
+    },
+    {
+      "pos": 181,
+      "title": "Menino Bonito",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/menino-bonito/"
+    },
+    {
+      "pos": 182,
+      "title": "Learn to Fly",
+      "artist": "Foo Fighters",
+      "url": "https://www.cifraclub.com.br/foo-fighters/learn-to-fly/"
+    },
+    {
+      "pos": 183,
+      "title": "Somos Um",
+      "artist": "Salzband",
+      "url": "https://www.cifraclub.com.br/salz-band/somos-um/"
+    },
+    {
+      "pos": 184,
+      "title": "Nada Por Mim",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/nada-por-mim/"
+    },
+    {
+      "pos": 185,
+      "title": "It's My Life",
+      "artist": "Bon Jovi",
+      "url": "https://www.cifraclub.com.br/bon-jovi/its-my-life/"
+    },
+    {
+      "pos": 186,
+      "title": "A Dor Desse Amor",
+      "artist": "KLB",
+      "url": "https://www.cifraclub.com.br/klb/a-dor-desse-amor/"
+    },
+    {
+      "pos": 187,
+      "title": "Times Like These",
+      "artist": "Foo Fighters",
+      "url": "https://www.cifraclub.com.br/foo-fighters/times-like-these/"
+    },
+    {
+      "pos": 188,
+      "title": "Wherever You Will Go",
+      "artist": "The Calling",
+      "url": "https://www.cifraclub.com.br/the-calling/wherever-you-will-go/"
+    },
+    {
+      "pos": 189,
+      "title": "Faz Parte do Meu Show",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/faz-parte-do-meu-show/"
+    },
+    {
+      "pos": 190,
+      "title": "A Viagem",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/a-viagem/"
+    },
+    {
+      "pos": 191,
+      "title": "Você Me Faz Tão Bem",
+      "artist": "Detonautas",
+      "url": "https://www.cifraclub.com.br/detonautas/voce-me-faz-tao-bem/"
+    },
+    {
+      "pos": 192,
+      "title": "Francés Limón",
+      "artist": "Los Enanitos Verdes",
+      "url": "https://www.cifraclub.com.br/enanitos-verdes/frances-limon/"
+    },
+    {
+      "pos": 193,
+      "title": "Crimen",
+      "artist": "Gustavo Cerati",
+      "url": "https://www.cifraclub.com.br/gustavo-cerati/crimen/"
+    },
+    {
+      "pos": 194,
+      "title": "Behind Blue Eyes",
+      "artist": "Limp Bizkit",
+      "url": "https://www.cifraclub.com.br/limp-bizkit/behind-blue-eyes/"
+    },
+    {
+      "pos": 195,
+      "title": "Ouro de Tolo",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/ouro-de-tolo/"
+    },
+    {
+      "pos": 196,
+      "title": "Highway To Hell",
+      "artist": "AC/DC",
+      "url": "https://www.cifraclub.com.br/ac-dc/highway-to-hell/"
+    },
+    {
+      "pos": 197,
+      "title": "Minha Alma",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/minha-alma/"
+    },
+    {
+      "pos": 198,
+      "title": "A Horse With No Name",
+      "artist": "America",
+      "url": "https://www.cifraclub.com.br/america/a-horse-with-no-name/"
+    },
+    {
+      "pos": 199,
+      "title": "Até o Fim",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/ate-fim/"
+    },
+    {
+      "pos": 200,
+      "title": "Como Eran Las Cosas",
+      "artist": "Babasónicos",
+      "url": "https://www.cifraclub.com.br/babasonicos/como-eran-las-cosas/"
+    },
+    {
+      "pos": 201,
+      "title": "Hoje Sou Eu Que Não Mais Te Quero",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/hoje-sou-eu-que-nao-mais-te-quero/"
+    },
+    {
+      "pos": 202,
+      "title": "Don't Stop Believin'",
+      "artist": "Journey",
+      "url": "https://www.cifraclub.com.br/journey/dont-stop-believin/"
+    },
+    {
+      "pos": 203,
+      "title": "Minha Vida",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/minha-vida-in-my-life/"
+    },
+    {
+      "pos": 204,
+      "title": "Dream On",
+      "artist": "Aerosmith",
+      "url": "https://www.cifraclub.com.br/aerosmith/dream-on/"
+    },
+    {
+      "pos": 205,
+      "title": "Só Por Uma Noite",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/so-por-uma-noite/"
+    },
+    {
+      "pos": 206,
+      "title": "Pra Dizer Adeus",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/pra-dizer-adeus/"
+    },
+    {
+      "pos": 207,
+      "title": "1406",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/1406/"
+    },
+    {
+      "pos": 208,
+      "title": "Cartas Pra Você",
+      "artist": "NX Zero",
+      "url": "https://www.cifraclub.com.br/nx-zero/cartas-pra-voce/"
+    },
+    {
+      "pos": 209,
+      "title": "O Passageiro",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/o-passageiro/"
+    },
+    {
+      "pos": 210,
+      "title": "O Poeta Está Vivo",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/o-poeta-esta-vivo/"
+    },
+    {
+      "pos": 211,
+      "title": "My Sweet Lord",
+      "artist": "George Harrison",
+      "url": "https://www.cifraclub.com.br/george-harrison/my-sweet-lord/"
+    },
+    {
+      "pos": 212,
+      "title": "Don't Dream It's Over",
+      "artist": "Crowded House",
+      "url": "https://www.cifraclub.com.br/crowded-house/dont-dream-its-over/"
+    },
+    {
+      "pos": 213,
+      "title": "A Las Nueve",
+      "artist": "No Te Va Gustar",
+      "url": "https://www.cifraclub.com.br/no-te-va-gustar/a-las-nueve/"
+    },
+    {
+      "pos": 214,
+      "title": "Seguindo No Trem Azul",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/seguindo-no-trem-azul/"
+    },
+    {
+      "pos": 215,
+      "title": "Trátame Suavemente",
+      "artist": "Soda Stereo",
+      "url": "https://www.cifraclub.com.br/soda-stereo/tratame-suavemente/"
+    },
+    {
+      "pos": 216,
+      "title": "Piano Bar",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/piano-bar/"
+    },
+    {
+      "pos": 217,
+      "title": "Me Adora",
+      "artist": "Pitty",
+      "url": "https://www.cifraclub.com.br/pitty/me-adora/"
+    },
+    {
+      "pos": 218,
+      "title": "Não É Sério",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/nao-serio/"
+    },
+    {
+      "pos": 219,
+      "title": "Your Love",
+      "artist": "The Outfield",
+      "url": "https://www.cifraclub.com.br/the-outfield/your-love/"
+    },
+    {
+      "pos": 220,
+      "title": "Flores",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/flores/"
+    },
+    {
+      "pos": 221,
+      "title": "Wake Me Up When September Ends",
+      "artist": "Green Day",
+      "url": "https://www.cifraclub.com.br/green-day/wake-me-up-when-september-ends/"
+    },
+    {
+      "pos": 222,
+      "title": "Sonífera Ilha",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/sonifera-ilha/"
+    },
+    {
+      "pos": 223,
+      "title": "Until I Found You",
+      "artist": "Stephen Sanchez",
+      "url": "https://www.cifraclub.com.br/stephen-sanchez/until-i-found-you/"
+    },
+    {
+      "pos": 224,
+      "title": "Amor Maior",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/amor-maior/"
+    },
+    {
+      "pos": 225,
+      "title": "Mais Uma Vez",
+      "artist": "Renato Russo",
+      "url": "https://www.cifraclub.com.br/renato-russo/mais-uma-vez/"
+    },
+    {
+      "pos": 226,
+      "title": "Outro Lugar",
+      "artist": "Detonautas",
+      "url": "https://www.cifraclub.com.br/detonautas/outro-lugar/"
+    },
+    {
+      "pos": 227,
+      "title": "Smoke on The Water",
+      "artist": "Deep Purple",
+      "url": "https://www.cifraclub.com.br/deep-purple/smoke-on-the-water/"
+    },
+    {
+      "pos": 228,
+      "title": "Longe de Você",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/longe-de-voce/"
+    },
+    {
+      "pos": 229,
+      "title": "Agora Só Falta Você",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/agora-so-falta-voce/"
+    },
+    {
+      "pos": 230,
+      "title": "Don't Stop Me Now",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/dont-stop-me-now/"
+    },
+    {
+      "pos": 231,
+      "title": "Pontes Indestrutíveis",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/pontes-indestrutiveis/"
+    },
+    {
+      "pos": 232,
+      "title": "Reggae do Manero",
+      "artist": "Raimundos",
+      "url": "https://www.cifraclub.com.br/raimundos/reggae-do-manero/"
+    },
+    {
+      "pos": 233,
+      "title": "Spending My Time",
+      "artist": "Roxette",
+      "url": "https://www.cifraclub.com.br/roxette/spending-my-time/"
+    },
+    {
+      "pos": 234,
+      "title": "Uma Brasileira",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/uma-brasileira/"
+    },
+    {
+      "pos": 235,
+      "title": "Come Together",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/come-together/"
+    },
+    {
+      "pos": 236,
+      "title": "A Dois Passos do Paraíso",
+      "artist": "Blitz",
+      "url": "https://www.cifraclub.com.br/blitz/a-dois-passos-do-paraiso/"
+    },
+    {
+      "pos": 237,
+      "title": "Twist And Shout",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/twist-and-shout-/"
+    },
+    {
+      "pos": 238,
+      "title": "Uma Arlinda Mulher",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/uma-arlinda-mulher/"
+    },
+    {
+      "pos": 239,
+      "title": "Seminare",
+      "artist": "Serú Girán",
+      "url": "https://www.cifraclub.com.br/seru-giran/seminare/"
+    },
+    {
+      "pos": 240,
+      "title": "Giz",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/giz/"
+    },
+    {
+      "pos": 241,
+      "title": "Cicatrices",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/cicatrices/"
+    },
+    {
+      "pos": 242,
+      "title": "Eu Nasci Há 10 Mil Anos Atrás",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/eu-nasci-ha-10-mil-anos-atras/"
+    },
+    {
+      "pos": 243,
+      "title": "Hey There Delilah",
+      "artist": "Plain White T's",
+      "url": "https://www.cifraclub.com.br/plain-white-ts/hey-there-delilah/"
+    },
+    {
+      "pos": 244,
+      "title": "Clocks",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/clocks/"
+    },
+    {
+      "pos": 245,
+      "title": "S.O.S",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/sos/"
+    },
+    {
+      "pos": 246,
+      "title": "Another Brick In The Wall, Part 2",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/another-brick-in-the-wall-part-2/"
+    },
+    {
+      "pos": 247,
+      "title": "Os Corações Não São Iguais",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/os-coracoes-nao-sao-iguais/"
+    },
+    {
+      "pos": 248,
+      "title": "Tennessee Whiskey",
+      "artist": "Chris Stapleton",
+      "url": "https://www.cifraclub.com.br/chris-stapleton/tennessee-whiskey/"
+    },
+    {
+      "pos": 249,
+      "title": "Help!",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/help/"
+    },
+    {
+      "pos": 250,
+      "title": "This Love",
+      "artist": "Maroon 5",
+      "url": "https://www.cifraclub.com.br/maroon-5/this-love/"
+    },
+    {
+      "pos": 251,
+      "title": "I Saw You Saying (That You Say That You Saw)",
+      "artist": "Raimundos",
+      "url": "https://www.cifraclub.com.br/raimundos/i-saw-you-saying-that-you-say-that-you-saw/"
+    },
+    {
+      "pos": 252,
+      "title": "O Dia Que Não Terminou",
+      "artist": "Detonautas",
+      "url": "https://www.cifraclub.com.br/detonautas/o-dia-que-nao-terminou/"
+    },
+    {
+      "pos": 253,
+      "title": "Good Riddance (Time Of Your Life)",
+      "artist": "Green Day",
+      "url": "https://www.cifraclub.com.br/green-day/good-riddance-time-of-your-life/"
+    },
+    {
+      "pos": 254,
+      "title": "Relicário",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/relicario/"
+    },
+    {
+      "pos": 255,
+      "title": "If I Fell",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/if-fell/"
+    },
+    {
+      "pos": 256,
+      "title": "I Want To Hold Your Hand",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/i-want-to-hold-your-hand/"
+    },
+    {
+      "pos": 257,
+      "title": "Fogo",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/fogo/"
+    },
+    {
+      "pos": 258,
+      "title": "Marvin",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/marvin/"
+    },
+    {
+      "pos": 259,
+      "title": "Michelle",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/michelle/"
+    },
+    {
+      "pos": 260,
+      "title": "Luz Dos Olhos",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/luz-dos-olhos/"
+    },
+    {
+      "pos": 261,
+      "title": "Auto-Reverse",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/auto-reverse/"
+    },
+    {
+      "pos": 262,
+      "title": "Free Bird",
+      "artist": "Lynyrd Skynyrd",
+      "url": "https://www.cifraclub.com.br/lynyrd-skynyrd/free-bird/"
+    },
+    {
+      "pos": 263,
+      "title": "Louve",
+      "artist": "Lu Alone",
+      "url": "https://www.cifraclub.com.br/lu-alone/louve/"
+    },
+    {
+      "pos": 264,
+      "title": "Admirável Chip Novo",
+      "artist": "Pitty",
+      "url": "https://www.cifraclub.com.br/pitty/admiravel-chip-novo/"
+    },
+    {
+      "pos": 265,
+      "title": "Canción Para Mi Muerte",
+      "artist": "Sui Generis",
+      "url": "https://www.cifraclub.com.br/sui-generis/cancion-para-mi-muerte/"
+    },
+    {
+      "pos": 266,
+      "title": "Champagne Supernova",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/champagne-supernova/"
+    },
+    {
+      "pos": 267,
+      "title": "Nunca Lo Olvides",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/nunca-lo-olvides/"
+    },
+    {
+      "pos": 268,
+      "title": "Eu Que Não Amo Você",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/eu-que-nao-amo-voce/"
+    },
+    {
+      "pos": 269,
+      "title": "O Trem Das 7",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/o-trem-das-sete/"
+    },
+    {
+      "pos": 270,
+      "title": "Here, There and Everywhere",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/here-there-and-everywhere/"
+    },
+    {
+      "pos": 271,
+      "title": "Creo",
+      "artist": "Callejeros",
+      "url": "https://www.cifraclub.com.br/callejeros/creo/"
+    },
+    {
+      "pos": 272,
+      "title": "Counting Stars",
+      "artist": "OneRepublic",
+      "url": "https://www.cifraclub.com.br/one-republic/counting-stars/"
+    },
+    {
+      "pos": 273,
+      "title": "Metal Contra As Nuvens",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/metal-contra-as-nuvens/"
+    },
+    {
+      "pos": 274,
+      "title": "Sereia",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/sereia/"
+    },
+    {
+      "pos": 275,
+      "title": "Eu Quero Sempre Mais",
+      "artist": "Ira!",
+      "url": "https://www.cifraclub.com.br/ira/eu-quero-sempre-mais/"
+    },
+    {
+      "pos": 276,
+      "title": "Fátima",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/fatima/"
+    },
+    {
+      "pos": 277,
+      "title": "It Must Have Been Love",
+      "artist": "Roxette",
+      "url": "https://www.cifraclub.com.br/roxette/it-must-have-been-love/"
+    },
+    {
+      "pos": 278,
+      "title": "Piano Man",
+      "artist": "Billy Joel",
+      "url": "https://www.cifraclub.com.br/billy-joel/piano-man/"
+    },
+    {
+      "pos": 279,
+      "title": "Thunderstruck",
+      "artist": "AC/DC",
+      "url": "https://www.cifraclub.com.br/ac-dc/thunderstruck/"
+    },
+    {
+      "pos": 280,
+      "title": "Another day in paradise",
+      "artist": "Phil Collins",
+      "url": "https://www.cifraclub.com.br/phil-collins/another-day-in-paradise/"
+    },
+    {
+      "pos": 281,
+      "title": "Me chama",
+      "artist": "Lobão",
+      "url": "https://www.cifraclub.com.br/lobao/me-chama/"
+    },
+    {
+      "pos": 282,
+      "title": "Arrancacorazones",
+      "artist": "Attaque 77",
+      "url": "https://www.cifraclub.com.br/attaque-77/arrancacorazones/"
+    },
+    {
+      "pos": 283,
+      "title": "Golden brown",
+      "artist": "The Stranglers",
+      "url": "https://www.cifraclub.com.br/the-stranglers/golden-brown/"
+    },
+    {
+      "pos": 284,
+      "title": "Amor E Sexo",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/amor-sexo/"
+    },
+    {
+      "pos": 285,
+      "title": "One",
+      "artist": "U2",
+      "url": "https://www.cifraclub.com.br/u2/one/"
+    },
+    {
+      "pos": 286,
+      "title": "I Want To Break Free",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/i-want-to-break-free/"
+    },
+    {
+      "pos": 287,
+      "title": "I Was Made For Loving You",
+      "artist": "KISS",
+      "url": "https://www.cifraclub.com.br/kiss/i-was-made-for-loving-you/"
+    },
+    {
+      "pos": 288,
+      "title": "Lança Perfume",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/lanca-perfume/"
+    },
+    {
+      "pos": 289,
+      "title": "I Still Haven't Found What I'm Looking For",
+      "artist": "U2",
+      "url": "https://www.cifraclub.com.br/u2/i-still-havent-found-what-im-looking-for/"
+    },
+    {
+      "pos": 290,
+      "title": "O Retorno de Saturno",
+      "artist": "Detonautas",
+      "url": "https://www.cifraclub.com.br/detonautas/o-retorno-de-saturno/"
+    },
+    {
+      "pos": 291,
+      "title": "Meninos e Meninas",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/meninos-meninas/"
+    },
+    {
+      "pos": 292,
+      "title": "Pintura Íntima",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/pintura-intima/"
+    },
+    {
+      "pos": 293,
+      "title": "Té Para Tres",
+      "artist": "Soda Stereo",
+      "url": "https://www.cifraclub.com.br/soda-stereo/te-para-tres/"
+    },
+    {
+      "pos": 294,
+      "title": "Welcome To The Jungle",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/welcome-to-the-jungle/"
+    },
+    {
+      "pos": 295,
+      "title": "Capim Guiné",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/capim-guine/"
+    },
+    {
+      "pos": 296,
+      "title": "Complicated",
+      "artist": "Avril Lavigne",
+      "url": "https://www.cifraclub.com.br/avril-lavigne/complicated/"
+    },
+    {
+      "pos": 297,
+      "title": "Pro Dia Nascer Feliz",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/pro-dia-nascer-feliz/"
+    },
+    {
+      "pos": 298,
+      "title": "Can't Take My Eyes Off You",
+      "artist": "Frankie Valli",
+      "url": "https://www.cifraclub.com.br/frank-valli/cant-take-my-eyes-off-you/"
+    },
+    {
+      "pos": 299,
+      "title": "A Sky Full Of Stars",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/a-sky-full-of-stars/"
+    },
+    {
+      "pos": 300,
+      "title": "Dreams",
+      "artist": "Fleetwood Mac",
+      "url": "https://www.cifraclub.com.br/fleetwood-mac/dreams/"
+    },
+    {
+      "pos": 301,
+      "title": "Oh! Darling",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/oh-darling/"
+    },
+    {
+      "pos": 302,
+      "title": "Monte Castelo",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/monte-castelo/"
+    },
+    {
+      "pos": 303,
+      "title": "Que Lloro",
+      "artist": "Sin Bandera",
+      "url": "https://www.cifraclub.com.br/sin-bandera/que-lloro/"
+    },
+    {
+      "pos": 304,
+      "title": "Decode",
+      "artist": "Paramore",
+      "url": "https://www.cifraclub.com.br/paramore/decode/"
+    },
+    {
+      "pos": 305,
+      "title": "Te Ver",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/te-ver/"
+    },
+    {
+      "pos": 306,
+      "title": "11 y 6",
+      "artist": "Fito Paez",
+      "url": "https://www.cifraclub.com.br/fito-paez/11-6/"
+    },
+    {
+      "pos": 307,
+      "title": "Cae El Sol",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/cae-el-sol/"
+    },
+    {
+      "pos": 308,
+      "title": "Por Enquanto",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/por-enquanto/"
+    },
+    {
+      "pos": 309,
+      "title": "Jackie Tequila",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/jackie-tequila/"
+    },
+    {
+      "pos": 310,
+      "title": "Easy",
+      "artist": "Faith No More",
+      "url": "https://www.cifraclub.com.br/faith-no-more/easy/"
+    },
+    {
+      "pos": 311,
+      "title": "Señora... Señora... Señora",
+      "artist": "Denise de Kalafe",
+      "url": "https://www.cifraclub.com.br/denisse-de-kalafe/seora-seora/"
+    },
+    {
+      "pos": 312,
+      "title": "Accidentally In Love",
+      "artist": "Counting Crows",
+      "url": "https://www.cifraclub.com.br/counting-crows/accidentally-in-love/"
+    },
+    {
+      "pos": 313,
+      "title": "Is This Love",
+      "artist": "Whitesnake",
+      "url": "https://www.cifraclub.com.br/whitesnake/is-this-love/"
+    },
+    {
+      "pos": 314,
+      "title": "Te Quiero",
+      "artist": "Hombres G",
+      "url": "https://www.cifraclub.com.br/hombres-g/te-quiero/"
+    },
+    {
+      "pos": 315,
+      "title": "Love Me Do",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/love-me-do/"
+    },
+    {
+      "pos": 316,
+      "title": "Súplica Cearense",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/suplica-cearense/"
+    },
+    {
+      "pos": 317,
+      "title": "Bete Balanço",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/bete-balanco/"
+    },
+    {
+      "pos": 318,
+      "title": "A Força do Amor",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/a-forca-do-amor/"
+    },
+    {
+      "pos": 319,
+      "title": "Os Cegos do Castelo",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/os-cegos-do-castelo/"
+    },
+    {
+      "pos": 320,
+      "title": "Desculpe o auê",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/desculpe-aue/"
+    },
+    {
+      "pos": 321,
+      "title": "Vícios e Virtudes",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/vicios-virtudes/"
+    },
+    {
+      "pos": 322,
+      "title": "Algo Parecido",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/algo-parecido-/"
+    },
+    {
+      "pos": 323,
+      "title": "O Último Romântico",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/o-ultimo-romantico/"
+    },
+    {
+      "pos": 324,
+      "title": "O Preço",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/o-preco-acustico-mtv/"
+    },
+    {
+      "pos": 325,
+      "title": "Romance Ideal",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/romance-ideal/"
+    },
+    {
+      "pos": 326,
+      "title": "Seguir Viviendo Sin Tu Amor",
+      "artist": "Luis Alberto Spinetta",
+      "url": "https://www.cifraclub.com.br/luis-alberto-spinetta/seguir-viviendo-sin-tu-amor/"
+    },
+    {
+      "pos": 327,
+      "title": "Enquanto Houver Sol",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/enquanto-houver-sol/"
+    },
+    {
+      "pos": 328,
+      "title": "Doce Vampiro",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/doce-vampiro/"
+    },
+    {
+      "pos": 329,
+      "title": "Labios Compartidos",
+      "artist": "Maná",
+      "url": "https://www.cifraclub.com.br/mana/labios-compartidos/"
+    },
+    {
+      "pos": 330,
+      "title": "Space Oddity",
+      "artist": "David Bowie",
+      "url": "https://www.cifraclub.com.br/david-bowie/a-space-oddity/"
+    },
+    {
+      "pos": 331,
+      "title": "Amanhã Não Se Sabe",
+      "artist": "LS Jack",
+      "url": "https://www.cifraclub.com.br/ls-jack/amanha-nao-se-sabe/"
+    },
+    {
+      "pos": 332,
+      "title": "Nada Sei",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/nada-sei/"
+    },
+    {
+      "pos": 333,
+      "title": "Te Levar Daqui",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/te-levar/"
+    },
+    {
+      "pos": 334,
+      "title": "Senhor do Tempo",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/senhor-do-tempo/"
+    },
+    {
+      "pos": 335,
+      "title": "Overkill",
+      "artist": "Men At Work",
+      "url": "https://www.cifraclub.com.br/men-at-work/overkill/"
+    },
+    {
+      "pos": 336,
+      "title": "O Que Sobrou do Céu",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/o-que-sobrou-do-ceu/"
+    },
+    {
+      "pos": 337,
+      "title": "Eu Quero Ver o Oco",
+      "artist": "Raimundos",
+      "url": "https://www.cifraclub.com.br/raimundos/eu-quero-ver-oco/"
+    },
+    {
+      "pos": 338,
+      "title": "Proud Mary",
+      "artist": "Creedence Clearwater Revival",
+      "url": "https://www.cifraclub.com.br/creedence-clearwater-revival/proud-mary/"
+    },
+    {
+      "pos": 339,
+      "title": "Rádio Pirata",
+      "artist": "RPM",
+      "url": "https://www.cifraclub.com.br/rpm/radio-pirata/"
+    },
+    {
+      "pos": 340,
+      "title": "Crazy Little Thing Called Love",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/crazy-little-thing-called-love/"
+    },
+    {
+      "pos": 341,
+      "title": "Paradise",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/paradise/"
+    },
+    {
+      "pos": 342,
+      "title": "Always On My Mind",
+      "artist": "Elvis Presley",
+      "url": "https://www.cifraclub.com.br/elvis-presley/always-on-my-mind/"
+    },
+    {
+      "pos": 343,
+      "title": "The Chain",
+      "artist": "Fleetwood Mac",
+      "url": "https://www.cifraclub.com.br/fleetwood-mac/the-chain/"
+    },
+    {
+      "pos": 344,
+      "title": "Mama, I'm Coming Home",
+      "artist": "Ozzy Osbourne",
+      "url": "https://www.cifraclub.com.br/ozzy-osbourne/mama-im-coming-home/"
+    },
+    {
+      "pos": 345,
+      "title": "Amor, Meu Grande Amor",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/amor-meu-grande-amor/"
+    },
+    {
+      "pos": 346,
+      "title": "The Long And Winding Road",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/the-long-and-winding-road/"
+    },
+    {
+      "pos": 347,
+      "title": "Bonsai",
+      "artist": "Alan Sutton y las criaturitas de la ansiedad",
+      "url": "https://www.cifraclub.com.br/alan-sutton-y-las-criaturitas-de-la-ansiedad/bonsai/"
+    },
+    {
+      "pos": 348,
+      "title": "A Maçã",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/a-maca/"
+    },
+    {
+      "pos": 349,
+      "title": "Coração Pirata",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/coracao-pirata/"
+    },
+    {
+      "pos": 350,
+      "title": "Golden",
+      "artist": "HUNTR/X",
+      "url": "https://www.cifraclub.com.br/huntrx/golden/"
+    },
+    {
+      "pos": 351,
+      "title": "We Are The Champions",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/we-are-the-champions/"
+    },
+    {
+      "pos": 352,
+      "title": "Ideologia",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/ideologia/"
+    },
+    {
+      "pos": 353,
+      "title": "Mundo Animal",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/mundo-animal/"
+    },
+    {
+      "pos": 354,
+      "title": "Tarde Vazia",
+      "artist": "Ira!",
+      "url": "https://www.cifraclub.com.br/ira/tarde-vazia/"
+    },
+    {
+      "pos": 355,
+      "title": "En La Ciudad de La Furia",
+      "artist": "Soda Stereo",
+      "url": "https://www.cifraclub.com.br/soda-stereo/en-la-ciudad-de-la-furia/"
+    },
+    {
+      "pos": 356,
+      "title": "Circo",
+      "artist": "VENERE VAI VENUS",
+      "url": "https://www.cifraclub.com.br/venere-vai-venus/circo/"
+    },
+    {
+      "pos": 357,
+      "title": "Torn",
+      "artist": "Natalie Imbruglia",
+      "url": "https://www.cifraclub.com.br/natalie-imbruglia/torn/"
+    },
+    {
+      "pos": 358,
+      "title": "Me Gusta",
+      "artist": "Ciro y los Persas",
+      "url": "https://www.cifraclub.com.br/ciro-los-persas/me-gusta/"
+    },
+    {
+      "pos": 359,
+      "title": "Eye of the Tiger",
+      "artist": "Survivor",
+      "url": "https://www.cifraclub.com.br/survivor/eye-of-the-tiger/"
+    },
+    {
+      "pos": 360,
+      "title": "Fuego",
+      "artist": "Intoxicados",
+      "url": "https://www.cifraclub.com.br/intoxicados/fuego/"
+    },
+    {
+      "pos": 361,
+      "title": "How You Remind Me",
+      "artist": "Nickelback",
+      "url": "https://www.cifraclub.com.br/nickelback/how-you-remind-me/"
+    },
+    {
+      "pos": 362,
+      "title": "Teto de Vidro",
+      "artist": "Pitty",
+      "url": "https://www.cifraclub.com.br/pitty/teto-de-vidro/"
+    },
+    {
+      "pos": 363,
+      "title": "You're Beautiful",
+      "artist": "James Blunt",
+      "url": "https://www.cifraclub.com.br/james-blunt/youre-beautiful/"
+    },
+    {
+      "pos": 364,
+      "title": "Dias de Luta",
+      "artist": "Ira!",
+      "url": "https://www.cifraclub.com.br/ira/dias-de-luta/"
+    },
+    {
+      "pos": 365,
+      "title": "Mother",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/mother/"
+    },
+    {
+      "pos": 366,
+      "title": "Vivir Sin Aire",
+      "artist": "Maná",
+      "url": "https://www.cifraclub.com.br/mana/vivir-sin-aire/"
+    },
+    {
+      "pos": 367,
+      "title": "Tan Lejos",
+      "artist": "No Te Va Gustar",
+      "url": "https://www.cifraclub.com.br/no-te-va-gustar/tan-lejos/"
+    },
+    {
+      "pos": 368,
+      "title": "Tan Solo",
+      "artist": "Los Piojos",
+      "url": "https://www.cifraclub.com.br/los-piojos/tan-solo/"
+    },
+    {
+      "pos": 369,
+      "title": "Você Sempre Será",
+      "artist": "Marjorie Estiano",
+      "url": "https://www.cifraclub.com.br/marjorie-estiano/voce-sempre-sera/"
+    },
+    {
+      "pos": 370,
+      "title": "Quando o Sol Se For",
+      "artist": "Detonautas",
+      "url": "https://www.cifraclub.com.br/detonautas/quando-sol-se-for/"
+    },
+    {
+      "pos": 371,
+      "title": "Live Forever",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/live-forever/"
+    },
+    {
+      "pos": 372,
+      "title": "Tu És o MDC da Minha Vida",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/tu-es-mdc-da-minha-vida/"
+    },
+    {
+      "pos": 373,
+      "title": "Dona do Meu Pensamento",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/dona-do-meu-pensamento/"
+    },
+    {
+      "pos": 374,
+      "title": "Só Rezo",
+      "artist": "NX Zero",
+      "url": "https://www.cifraclub.com.br/nx-zero/so-rezo/"
+    },
+    {
+      "pos": 375,
+      "title": "Sweet Home Alabama",
+      "artist": "Lynyrd Skynyrd",
+      "url": "https://www.cifraclub.com.br/lynyrd-skynyrd/sweet-home-alabama/"
+    },
+    {
+      "pos": 376,
+      "title": "Rodo Cotidiano",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/rodo-cotidiano/"
+    },
+    {
+      "pos": 377,
+      "title": "Landslide",
+      "artist": "Fleetwood Mac",
+      "url": "https://www.cifraclub.com.br/fleetwood-mac/landslide/"
+    },
+    {
+      "pos": 378,
+      "title": "Africa",
+      "artist": "Toto",
+      "url": "https://www.cifraclub.com.br/toto/africa/"
+    },
+    {
+      "pos": 379,
+      "title": "I Miss You",
+      "artist": "blink-182",
+      "url": "https://www.cifraclub.com.br/blink-182/i-miss-you/"
+    },
+    {
+      "pos": 380,
+      "title": "Saideira",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/saideira/"
+    },
+    {
+      "pos": 381,
+      "title": "Against All Odds",
+      "artist": "Phil Collins",
+      "url": "https://www.cifraclub.com.br/phil-collins/against-all-odds/"
+    },
+    {
+      "pos": 382,
+      "title": "Quase Um Segundo",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/quase-um-segundo/"
+    },
+    {
+      "pos": 383,
+      "title": "Crazy Train",
+      "artist": "Ozzy Osbourne",
+      "url": "https://www.cifraclub.com.br/ozzy-osbourne/crazy-train/"
+    },
+    {
+      "pos": 384,
+      "title": "Love Hurts",
+      "artist": "Nazareth",
+      "url": "https://www.cifraclub.com.br/nazareth/love-hurts/"
+    },
+    {
+      "pos": 385,
+      "title": "Tanto (I Want You)",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/tanto/"
+    },
+    {
+      "pos": 386,
+      "title": "La Bella Luna",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/la-bella-luna/"
+    },
+    {
+      "pos": 387,
+      "title": "She Will Be Loved",
+      "artist": "Maroon 5",
+      "url": "https://www.cifraclub.com.br/maroon-5/she-will-be-loved/"
+    },
+    {
+      "pos": 388,
+      "title": "American Idiot",
+      "artist": "Green Day",
+      "url": "https://www.cifraclub.com.br/green-day/american-idiot/"
+    },
+    {
+      "pos": 389,
+      "title": "Breathe",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/breathe/"
+    },
+    {
+      "pos": 390,
+      "title": "Down Under",
+      "artist": "Men At Work",
+      "url": "https://www.cifraclub.com.br/men-at-work/down-under/"
+    },
+    {
+      "pos": 391,
+      "title": "Homero",
+      "artist": "Viejas Locas",
+      "url": "https://www.cifraclub.com.br/viejas-locas/homero/"
+    },
+    {
+      "pos": 392,
+      "title": "Adiós",
+      "artist": "Gustavo Cerati",
+      "url": "https://www.cifraclub.com.br/gustavo-cerati/adios/"
+    },
+    {
+      "pos": 393,
+      "title": "Linda",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/linda/"
+    },
+    {
+      "pos": 394,
+      "title": "Devuélveme A Mi Chica",
+      "artist": "Hombres G",
+      "url": "https://www.cifraclub.com.br/hombres-g/devuelveme-mi-chica/"
+    },
+    {
+      "pos": 395,
+      "title": "Máscara",
+      "artist": "Pitty",
+      "url": "https://www.cifraclub.com.br/pitty/mascara/"
+    },
+    {
+      "pos": 396,
+      "title": "Massachusetts",
+      "artist": "Bee Gees",
+      "url": "https://www.cifraclub.com.br/bee-gees/massachusetts/"
+    },
+    {
+      "pos": 397,
+      "title": "Chopis Centis",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/chopis-centis/"
+    },
+    {
+      "pos": 398,
+      "title": "Best Of You",
+      "artist": "Foo Fighters",
+      "url": "https://www.cifraclub.com.br/foo-fighters/best-of-you/"
+    },
+    {
+      "pos": 399,
+      "title": "Perfect",
+      "artist": "Simple Plan",
+      "url": "https://www.cifraclub.com.br/simple-plan/perfect/"
+    },
+    {
+      "pos": 400,
+      "title": "Diz Pra Mim",
+      "artist": "Malta",
+      "url": "https://www.cifraclub.com.br/banda-malta/diz-pra-mim/"
+    },
+    {
+      "pos": 401,
+      "title": "Por Você",
+      "artist": "Frejat",
+      "url": "https://www.cifraclub.com.br/frejat/por-voce/"
+    },
+    {
+      "pos": 402,
+      "title": "Vento Ventania",
+      "artist": "Biquini Cavadão",
+      "url": "https://www.cifraclub.com.br/biquini-cavadao/vento-ventania/"
+    },
+    {
+      "pos": 403,
+      "title": "Canção Noturna",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/cancao-noturna/"
+    },
+    {
+      "pos": 404,
+      "title": "Eleanor Rigby",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/eleanor-rigby/"
+    },
+    {
+      "pos": 405,
+      "title": "Chuva de Prata",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/chuva-de-prata/"
+    },
+    {
+      "pos": 406,
+      "title": "Entre Canibales",
+      "artist": "Soda Stereo",
+      "url": "https://www.cifraclub.com.br/soda-stereo/entre-canibales/"
+    },
+    {
+      "pos": 407,
+      "title": "Starman",
+      "artist": "David Bowie",
+      "url": "https://www.cifraclub.com.br/david-bowie/starman/"
+    },
+    {
+      "pos": 408,
+      "title": "Oh, Pretty Woman",
+      "artist": "Roy Orbison",
+      "url": "https://www.cifraclub.com.br/roy-orbison/pretty-woman/"
+    },
+    {
+      "pos": 409,
+      "title": "Eu Vou Estar",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/eu-vou-estar/"
+    },
+    {
+      "pos": 410,
+      "title": "The Final Countdown",
+      "artist": "Europe",
+      "url": "https://www.cifraclub.com.br/europe/the-final-countdown/"
+    },
+    {
+      "pos": 411,
+      "title": "Rosas",
+      "artist": "La Oreja de Van Gogh",
+      "url": "https://www.cifraclub.com.br/la-oreja-de-van-gogh-musicas/rosas/"
+    },
+    {
+      "pos": 412,
+      "title": "Besos En Guerra (feat. Juanes)",
+      "artist": "Morat",
+      "url": "https://www.cifraclub.com.br/morat/besos-en-guerra-feat-juanes/"
+    },
+    {
+      "pos": 413,
+      "title": "Homem do Leme",
+      "artist": "Xutos &amp; Pontapés",
+      "url": "https://www.cifraclub.com.br/xutos-e-pontapes/homem-do-leme/"
+    },
+    {
+      "pos": 414,
+      "title": "I Started A Joke",
+      "artist": "Bee Gees",
+      "url": "https://www.cifraclub.com.br/bee-gees/i-started-joke/"
+    },
+    {
+      "pos": 415,
+      "title": "Mordida de Amor",
+      "artist": "Yahoo",
+      "url": "https://www.cifraclub.com.br/yahoo/mordida-de-amor/"
+    },
+    {
+      "pos": 416,
+      "title": "Olhar 43",
+      "artist": "RPM",
+      "url": "https://www.cifraclub.com.br/rpm/olhar-43/"
+    },
+    {
+      "pos": 417,
+      "title": "Eu Também Vou Reclamar",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/eu-tambem-vou-reclamar/"
+    },
+    {
+      "pos": 418,
+      "title": "Hallelujah",
+      "artist": "Jeff Buckley",
+      "url": "https://www.cifraclub.com.br/jeff-buckley/hallelujah/"
+    },
+    {
+      "pos": 419,
+      "title": "A Day In The Life",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/a-day-in-the-life/"
+    },
+    {
+      "pos": 420,
+      "title": "My Way",
+      "artist": "Elvis Presley",
+      "url": "https://www.cifraclub.com.br/elvis-presley/my-way/"
+    },
+    {
+      "pos": 421,
+      "title": "Pro Dia Nascer Feliz",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/pro-dia-nascer-feliz/"
+    },
+    {
+      "pos": 422,
+      "title": "Tudo Que Ela Gosta de Escutar",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/tudo-que-ela-gosta-de-escutar/"
+    },
+    {
+      "pos": 423,
+      "title": "Anda Comigo Ver Os Aviões",
+      "artist": "Os Azeitonas",
+      "url": "https://www.cifraclub.com.br/os-azeitonas/anda-comigo-ver-os-avioes/"
+    },
+    {
+      "pos": 424,
+      "title": "Ganas de Verte",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/ganas-de-verte/"
+    },
+    {
+      "pos": 425,
+      "title": "Meu Universo É Você",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/meu-universo-voce/"
+    },
+    {
+      "pos": 426,
+      "title": "Listen To Your Heart",
+      "artist": "Roxette",
+      "url": "https://www.cifraclub.com.br/roxette/listen-to-your-heart/"
+    },
+    {
+      "pos": 427,
+      "title": "Erva Venenosa",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/erva-venenosa/"
+    },
+    {
+      "pos": 428,
+      "title": "Wanted Dead Or Alive",
+      "artist": "Bon Jovi",
+      "url": "https://www.cifraclub.com.br/bon-jovi/wanted-dead-or-alive/"
+    },
+    {
+      "pos": 429,
+      "title": "Under Pressure",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/under-pressure/"
+    },
+    {
+      "pos": 430,
+      "title": "Bed of Roses",
+      "artist": "Bon Jovi",
+      "url": "https://www.cifraclub.com.br/bon-jovi/bed-of-roses/"
+    },
+    {
+      "pos": 431,
+      "title": "Certas Coisas",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/certas-coisas/"
+    },
+    {
+      "pos": 432,
+      "title": "Cactus",
+      "artist": "Gustavo Cerati",
+      "url": "https://www.cifraclub.com.br/gustavo-cerati/cactus/"
+    },
+    {
+      "pos": 433,
+      "title": "Across The Universe",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/across-the-universe/"
+    },
+    {
+      "pos": 434,
+      "title": "Você Vai Lembrar de Mim",
+      "artist": "Nenhum de Nós",
+      "url": "https://www.cifraclub.com.br/nenhum-de-nos/voce-vai-lembrar-de-mim/"
+    },
+    {
+      "pos": 435,
+      "title": "Anjo",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/anjo/"
+    },
+    {
+      "pos": 436,
+      "title": "Cuando No Estás",
+      "artist": "Andrés Calamaro",
+      "url": "https://www.cifraclub.com.br/andres-calamaro/cuando-no-estas/"
+    },
+    {
+      "pos": 437,
+      "title": "Slow Dancing In A Burning Room",
+      "artist": "John Mayer",
+      "url": "https://www.cifraclub.com.br/john-mayer/slow-dancing-in-burning-room/"
+    },
+    {
+      "pos": 438,
+      "title": "Monsters",
+      "artist": "James Blunt",
+      "url": "https://www.cifraclub.com.br/james-blunt/monsters/"
+    },
+    {
+      "pos": 439,
+      "title": "Ese Maldito Momento",
+      "artist": "No Te Va Gustar",
+      "url": "https://www.cifraclub.com.br/no-te-va-gustar/esse-maldito-momento/"
+    },
+    {
+      "pos": 440,
+      "title": "Envelheço na cidade",
+      "artist": "Ira!",
+      "url": "https://www.cifraclub.com.br/ira/envelheco-na-cidade/"
+    },
+    {
+      "pos": 441,
+      "title": "Gravity",
+      "artist": "John Mayer",
+      "url": "https://www.cifraclub.com.br/john-mayer/gravity/"
+    },
+    {
+      "pos": 442,
+      "title": "Até quando esperar",
+      "artist": "Plebe Rude",
+      "url": "https://www.cifraclub.com.br/plebe-rude/ate-quando-esperar/"
+    },
+    {
+      "pos": 443,
+      "title": "El Loco",
+      "artist": "Babasónicos",
+      "url": "https://www.cifraclub.com.br/babasonicos/el-loco/"
+    },
+    {
+      "pos": 444,
+      "title": "Shine On You Crazy Diamond",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/shine-on-you-crazy-diamond/"
+    },
+    {
+      "pos": 445,
+      "title": "Wild Horses",
+      "artist": "The Rolling Stones",
+      "url": "https://www.cifraclub.com.br/the-rolling-stones/wild-horses/"
+    },
+    {
+      "pos": 446,
+      "title": "Payphone",
+      "artist": "Maroon 5",
+      "url": "https://www.cifraclub.com.br/maroon-5/payphone/"
+    },
+    {
+      "pos": 447,
+      "title": "Far Away",
+      "artist": "Nickelback",
+      "url": "https://www.cifraclub.com.br/nickelback/far-away/"
+    },
+    {
+      "pos": 448,
+      "title": "Bicho de Ciudad",
+      "artist": "Los Piojos",
+      "url": "https://www.cifraclub.com.br/los-piojos/bicho-de-ciudad/"
+    },
+    {
+      "pos": 449,
+      "title": "Cuide Bem do Seu Amor",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/cuide-bem-do-seu-amor/"
+    },
+    {
+      "pos": 450,
+      "title": "Ela Não Está Aqui",
+      "artist": "KLB",
+      "url": "https://www.cifraclub.com.br/klb/ela-nao-esta-aqui/"
+    },
+    {
+      "pos": 451,
+      "title": "A Paz",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/a-paz/"
+    },
+    {
+      "pos": 452,
+      "title": "Dia Especial",
+      "artist": "Cidadão Quem",
+      "url": "https://www.cifraclub.com.br/cidadao-quem/dia-especial/"
+    },
+    {
+      "pos": 453,
+      "title": "Do You Want To Know A Secret",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/do-you-want-to-know-secret/"
+    },
+    {
+      "pos": 454,
+      "title": "Lá Vem o Alemão",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/la-vem-alemao/"
+    },
+    {
+      "pos": 455,
+      "title": "Same Mistake",
+      "artist": "James Blunt",
+      "url": "https://www.cifraclub.com.br/james-blunt/same-mistake/"
+    },
+    {
+      "pos": 456,
+      "title": "Assim Caminha a Humanidade",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/assim-caminha-humanidade/"
+    },
+    {
+      "pos": 457,
+      "title": "Caso Sério",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/caso-serio/"
+    },
+    {
+      "pos": 458,
+      "title": "Ligação",
+      "artist": "NX Zero",
+      "url": "https://www.cifraclub.com.br/nx-zero/ligacao/"
+    },
+    {
+      "pos": 459,
+      "title": "Psycho Killer",
+      "artist": "Talking Heads",
+      "url": "https://www.cifraclub.com.br/talking-heads/psycho-killer/"
+    },
+    {
+      "pos": 460,
+      "title": "Alívio Imediato",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/alivio-imediato/"
+    },
+    {
+      "pos": 461,
+      "title": "Garota Nacional",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/garota-nacional/"
+    },
+    {
+      "pos": 462,
+      "title": "O Que Eu Também Não Entendo",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/o-que-eu-tambem-nao-entendo/"
+    },
+    {
+      "pos": 463,
+      "title": "Johnny B. Goode",
+      "artist": "Chuck Berry",
+      "url": "https://www.cifraclub.com.br/chuck-berry/johnny-b-good/"
+    },
+    {
+      "pos": 464,
+      "title": "Rocanroles Sin Destino",
+      "artist": "Callejeros",
+      "url": "https://www.cifraclub.com.br/callejeros/rocanroles-sin-destino/"
+    },
+    {
+      "pos": 465,
+      "title": "De costas para o mar",
+      "artist": "Rodox",
+      "url": "https://www.cifraclub.com.br/rodox/de-costas-para-mar/"
+    },
+    {
+      "pos": 466,
+      "title": "La Parte de Adelante",
+      "artist": "Andrés Calamaro",
+      "url": "https://www.cifraclub.com.br/andres-calamaro/la-parte-de-adelante/"
+    },
+    {
+      "pos": 467,
+      "title": "Prófugos",
+      "artist": "Soda Stereo",
+      "url": "https://www.cifraclub.com.br/soda-stereo/profugos/"
+    },
+    {
+      "pos": 468,
+      "title": "Puente",
+      "artist": "Gustavo Cerati",
+      "url": "https://www.cifraclub.com.br/gustavo-cerati/puente/"
+    },
+    {
+      "pos": 469,
+      "title": "Sereníssima",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/serenissima/"
+    },
+    {
+      "pos": 470,
+      "title": "Me Lambe",
+      "artist": "Raimundos",
+      "url": "https://www.cifraclub.com.br/raimundos/me-lambe/"
+    },
+    {
+      "pos": 471,
+      "title": "La Bamba",
+      "artist": "Ritchie Valens",
+      "url": "https://www.cifraclub.com.br/valens-richie/la-bamba/"
+    },
+    {
+      "pos": 472,
+      "title": "Unchained Melody",
+      "artist": "Elvis Presley",
+      "url": "https://www.cifraclub.com.br/elvis-presley/unchained-melody/"
+    },
+    {
+      "pos": 473,
+      "title": "No Te Apartes de Mi",
+      "artist": "Vicentico",
+      "url": "https://www.cifraclub.com.br/vicentico/no-te-apartes-de-mi/"
+    },
+    {
+      "pos": 474,
+      "title": "T.N.T.",
+      "artist": "AC/DC",
+      "url": "https://www.cifraclub.com.br/ac-dc/tnt/"
+    },
+    {
+      "pos": 475,
+      "title": "Close to You",
+      "artist": "Carpenters",
+      "url": "https://www.cifraclub.com.br/carpenters/close-to-you/"
+    },
+    {
+      "pos": 476,
+      "title": "Civil War",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/civil-war/"
+    },
+    {
+      "pos": 477,
+      "title": "Hey You",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/hey-you/"
+    },
+    {
+      "pos": 478,
+      "title": "You'll Be In My Heart",
+      "artist": "Phil Collins",
+      "url": "https://www.cifraclub.com.br/phil-collins/youll-be-in-my-heart/"
+    },
+    {
+      "pos": 479,
+      "title": "Sábado de Sol",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/sabado-de-sol/"
+    },
+    {
+      "pos": 480,
+      "title": "Andrea Doria",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/andrea-doria/"
+    },
+    {
+      "pos": 481,
+      "title": "Independência",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/independencia/"
+    },
+    {
+      "pos": 482,
+      "title": "I Want To Know What Love Is",
+      "artist": "Foreigner",
+      "url": "https://www.cifraclub.com.br/foreigner/i-want-to-know-what-love-is/"
+    },
+    {
+      "pos": 483,
+      "title": "Persiana Americana",
+      "artist": "Soda Stereo",
+      "url": "https://www.cifraclub.com.br/soda-stereo/persiana-americana-67213/"
+    },
+    {
+      "pos": 484,
+      "title": "I'm With You",
+      "artist": "Avril Lavigne",
+      "url": "https://www.cifraclub.com.br/avril-lavigne/im-with-you-8570/"
+    },
+    {
+      "pos": 485,
+      "title": "Carry On Wayward Son",
+      "artist": "Kansas",
+      "url": "https://www.cifraclub.com.br/kansas/carry-on-my-wayward-son/"
+    },
+    {
+      "pos": 486,
+      "title": "Somebody To Love",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/somebody-to-love/"
+    },
+    {
+      "pos": 487,
+      "title": "Strawberry Fields Forever",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/strawberry-fields-forever/"
+    },
+    {
+      "pos": 488,
+      "title": "Should I Stay Or Should I Go",
+      "artist": "The Clash",
+      "url": "https://www.cifraclub.com.br/the-clash/should-stay-or-should-go/"
+    },
+    {
+      "pos": 489,
+      "title": "Hey, Soul Sister",
+      "artist": "Train",
+      "url": "https://www.cifraclub.com.br/train/hey-soul-sister/"
+    },
+    {
+      "pos": 490,
+      "title": "A Cera",
+      "artist": "O Surto",
+      "url": "https://www.cifraclub.com.br/o-surto/a-cera/"
+    },
+    {
+      "pos": 491,
+      "title": "Puesto",
+      "artist": "Babasónicos",
+      "url": "https://www.cifraclub.com.br/babasonicos/puesto/"
+    },
+    {
+      "pos": 492,
+      "title": "All Star",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/all-star/"
+    },
+    {
+      "pos": 493,
+      "title": "Bajan",
+      "artist": "Luis Alberto Spinetta",
+      "url": "https://www.cifraclub.com.br/luis-alberto-spinetta/bajan/"
+    },
+    {
+      "pos": 494,
+      "title": "Killing In The Name",
+      "artist": "Rage Against The Machine",
+      "url": "https://www.cifraclub.com.br/rage-against-the-machine/killing-in-the-name/"
+    },
+    {
+      "pos": 495,
+      "title": "Solo Aqui",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/solo-aqui/"
+    },
+    {
+      "pos": 496,
+      "title": "This I Love",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/this-love/"
+    },
+    {
+      "pos": 497,
+      "title": "Caraluna",
+      "artist": "Bacilos",
+      "url": "https://www.cifraclub.com.br/bacilos/caraluna/"
+    },
+    {
+      "pos": 498,
+      "title": "Money for nothing",
+      "artist": "Dire Straits",
+      "url": "https://www.cifraclub.com.br/dire-straits/money-for-nothing/"
+    },
+    {
+      "pos": 499,
+      "title": "Al Capone",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/al-capone/"
+    },
+    {
+      "pos": 500,
+      "title": "Porque Eu Sei Que É Amor",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/porque-eu-sei-que-amor/"
+    },
+    {
+      "pos": 501,
+      "title": "Geração Coca-cola",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/geracao-coca-cola/"
+    },
+    {
+      "pos": 502,
+      "title": "Ella Dijo",
+      "artist": "Estelares",
+      "url": "https://www.cifraclub.com.br/estelares/ella-dijo/"
+    },
+    {
+      "pos": 503,
+      "title": "Déjà Vu",
+      "artist": "Pitty",
+      "url": "https://www.cifraclub.com.br/pitty/deja-vu/"
+    },
+    {
+      "pos": 504,
+      "title": "Paloma",
+      "artist": "Andrés Calamaro",
+      "url": "https://www.cifraclub.com.br/andres-calamaro/paloma/"
+    },
+    {
+      "pos": 505,
+      "title": "Angie",
+      "artist": "The Rolling Stones",
+      "url": "https://www.cifraclub.com.br/the-rolling-stones/angie/"
+    },
+    {
+      "pos": 506,
+      "title": "Se Foi Tão Fácil",
+      "artist": "Fresno",
+      "url": "https://www.cifraclub.com.br/fresno/se-foi-tao-facil/"
+    },
+    {
+      "pos": 507,
+      "title": "I'll Be There For You",
+      "artist": "Bon Jovi",
+      "url": "https://www.cifraclub.com.br/bon-jovi/ill-be-there-for-you/"
+    },
+    {
+      "pos": 508,
+      "title": "Eu Não Matei Joana D'ark",
+      "artist": "Camisa de Vênus",
+      "url": "https://www.cifraclub.com.br/camisa-de-venus/eu-nao-matei-joana-dark/"
+    },
+    {
+      "pos": 509,
+      "title": "Rayando El Sol",
+      "artist": "Maná",
+      "url": "https://www.cifraclub.com.br/mana/rayando-el-sol/"
+    },
+    {
+      "pos": 510,
+      "title": "Amianto",
+      "artist": "Supercombo",
+      "url": "https://www.cifraclub.com.br/supercombo/amianto/"
+    },
+    {
+      "pos": 511,
+      "title": "I Will",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/i-will/"
+    },
+    {
+      "pos": 512,
+      "title": "Don't Go Away",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/dont-go-away/"
+    },
+    {
+      "pos": 513,
+      "title": "(I Can't Get No) Satisfaction",
+      "artist": "The Rolling Stones",
+      "url": "https://www.cifraclub.com.br/the-rolling-stones/satisfaction/"
+    },
+    {
+      "pos": 514,
+      "title": "Last Night On Earth",
+      "artist": "Green Day",
+      "url": "https://www.cifraclub.com.br/green-day/last-night-on-earth/"
+    },
+    {
+      "pos": 515,
+      "title": "Quase Um Segundo",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/por-quase-um-segundo/"
+    },
+    {
+      "pos": 516,
+      "title": "Tão Seu",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/tao-seu/"
+    },
+    {
+      "pos": 517,
+      "title": "Rezo Por Vos",
+      "artist": "Charly García",
+      "url": "https://www.cifraclub.com.br/charly-garcia/rezo-por-vos/"
+    },
+    {
+      "pos": 518,
+      "title": "Dia Quente",
+      "artist": "Rodox",
+      "url": "https://www.cifraclub.com.br/rodox/dia-quente/"
+    },
+    {
+      "pos": 519,
+      "title": "Bajos Instintos",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/bajos-instintos/"
+    },
+    {
+      "pos": 520,
+      "title": "Bad Moon Rising",
+      "artist": "Creedence Clearwater Revival",
+      "url": "https://www.cifraclub.com.br/creedence-clearwater-revival/bad-moon-rising/"
+    },
+    {
+      "pos": 521,
+      "title": "Putita",
+      "artist": "Babasónicos",
+      "url": "https://www.cifraclub.com.br/babasonicos/putita/"
+    },
+    {
+      "pos": 522,
+      "title": "Zona de Promesas",
+      "artist": "Gustavo Cerati",
+      "url": "https://www.cifraclub.com.br/gustavo-cerati/zona-de-promesas/"
+    },
+    {
+      "pos": 523,
+      "title": "Memórias",
+      "artist": "Malta",
+      "url": "https://www.cifraclub.com.br/banda-malta/memorias/"
+    },
+    {
+      "pos": 524,
+      "title": "Barro Tal Vez",
+      "artist": "Luis Alberto Spinetta",
+      "url": "https://www.cifraclub.com.br/luis-alberto-spinetta/barro-tal-vez/"
+    },
+    {
+      "pos": 525,
+      "title": "Meu Coração Te Pertence",
+      "artist": "Salzband",
+      "url": "https://www.cifraclub.com.br/salz-band/meu-coracao-te-pertence/"
+    },
+    {
+      "pos": 526,
+      "title": "A Paixão",
+      "artist": "Rui Veloso",
+      "url": "https://www.cifraclub.com.br/rui-veloso/anel-de-rubi/"
+    },
+    {
+      "pos": 527,
+      "title": "Sos",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/sos-2/"
+    },
+    {
+      "pos": 528,
+      "title": "Mar de Gente",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/mar-de-gente/"
+    },
+    {
+      "pos": 529,
+      "title": "Toda Forma de Poder",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/toda-forma-de-poder/"
+    },
+    {
+      "pos": 530,
+      "title": "Sunday Morning",
+      "artist": "Maroon 5",
+      "url": "https://www.cifraclub.com.br/maroon-5/sunday-morning/"
+    },
+    {
+      "pos": 531,
+      "title": "Lutar Pelo Que É Meu",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/lutar-pelo-que-meu/"
+    },
+    {
+      "pos": 532,
+      "title": "Another One Bites The Dust",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/another-one-bites-the-dust/"
+    },
+    {
+      "pos": 533,
+      "title": "Piloto Automático",
+      "artist": "Supercombo",
+      "url": "https://www.cifraclub.com.br/supercombo/piloto-automatico/"
+    },
+    {
+      "pos": 534,
+      "title": "Cai a Noite",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/cai-noite/"
+    },
+    {
+      "pos": 535,
+      "title": "Daniel Na Cova Dos Leões",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/daniel-na-cova-dos-leoes/"
+    },
+    {
+      "pos": 536,
+      "title": "Disco Voador",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/disco-voador/"
+    },
+    {
+      "pos": 537,
+      "title": "A Hard Day's Night",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/a-hard-days-night/"
+    },
+    {
+      "pos": 538,
+      "title": "Quizas Porque",
+      "artist": "Sui Generis",
+      "url": "https://www.cifraclub.com.br/sui-generis/quizas-porque/"
+    },
+    {
+      "pos": 539,
+      "title": "Óculos",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/oculos/"
+    },
+    {
+      "pos": 540,
+      "title": "Golden Slumbers",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/golden-slumbers/"
+    },
+    {
+      "pos": 541,
+      "title": "You Give Love A Bad Name",
+      "artist": "Bon Jovi",
+      "url": "https://www.cifraclub.com.br/bon-jovi/you-give-love-bad-name/"
+    },
+    {
+      "pos": 542,
+      "title": "Paradise City",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/paradise-city/"
+    },
+    {
+      "pos": 543,
+      "title": "Tudo Bem",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/tudo-bem/"
+    },
+    {
+      "pos": 544,
+      "title": "Caleidoscópio",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/caleidoscopio/"
+    },
+    {
+      "pos": 545,
+      "title": "Música Urbana",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/musica-urbana/"
+    },
+    {
+      "pos": 546,
+      "title": "Tédio",
+      "artist": "Biquini Cavadão",
+      "url": "https://www.cifraclub.com.br/biquini-cavadao/tedio/"
+    },
+    {
+      "pos": 547,
+      "title": "Vivamos El Momento",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/vivamos-el-momento/"
+    },
+    {
+      "pos": 548,
+      "title": "El Fantasma",
+      "artist": "Árbol",
+      "url": "https://www.cifraclub.com.br/arbol/el-fantasma/"
+    },
+    {
+      "pos": 549,
+      "title": "Fuiste Lo Mejor",
+      "artist": "Intoxicados",
+      "url": "https://www.cifraclub.com.br/intoxicados/fuiste-lo-mejor/"
+    },
+    {
+      "pos": 550,
+      "title": "Join Me In Death",
+      "artist": "Him",
+      "url": "https://www.cifraclub.com.br/him/join-me-in-death/"
+    },
+    {
+      "pos": 551,
+      "title": "Para Tu Amor",
+      "artist": "Juanes",
+      "url": "https://www.cifraclub.com.br/juanes/para-tu-amor/"
+    },
+    {
+      "pos": 552,
+      "title": "Killer Queen",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/killer-queen/"
+    },
+    {
+      "pos": 553,
+      "title": "Débil Metal",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/debil-metal/"
+    },
+    {
+      "pos": 554,
+      "title": "Confio Em Deus",
+      "artist": "Thiago Godoi",
+      "url": "https://www.cifraclub.com.br/thiago-godoi/confio-em-deus/"
+    },
+    {
+      "pos": 555,
+      "title": "Everything I Do",
+      "artist": "Bryan Adams",
+      "url": "https://www.cifraclub.com.br/bryan-adams/everything-do/"
+    },
+    {
+      "pos": 556,
+      "title": "Balada Del Diablo Y La Muerte",
+      "artist": "La Renga",
+      "url": "https://www.cifraclub.com.br/la-renga/la-balada-del-diablo-la-muerte/"
+    },
+    {
+      "pos": 557,
+      "title": "A Cura",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/a-cura-disco-2/"
+    },
+    {
+      "pos": 558,
+      "title": "Te Quiero Igual",
+      "artist": "Andrés Calamaro",
+      "url": "https://www.cifraclub.com.br/andres-calamaro/te-quiero-igual/"
+    },
+    {
+      "pos": 559,
+      "title": "When I Come Around",
+      "artist": "Green Day",
+      "url": "https://www.cifraclub.com.br/green-day/when-come-around/"
+    },
+    {
+      "pos": 560,
+      "title": "Till There Was You",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/till-there-was-you/"
+    },
+    {
+      "pos": 561,
+      "title": "Me Deixa",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/me-deixa/"
+    },
+    {
+      "pos": 562,
+      "title": "Adivinha o Que",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/advinha-que/"
+    },
+    {
+      "pos": 563,
+      "title": "Jumento Celestino",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/jumento-celestino/"
+    },
+    {
+      "pos": 564,
+      "title": "Silver Springs",
+      "artist": "Fleetwood Mac",
+      "url": "https://www.cifraclub.com.br/fleetwood-mac/silver-springs/"
+    },
+    {
+      "pos": 565,
+      "title": "Mariposa Tecknicolor",
+      "artist": "Fito Paez",
+      "url": "https://www.cifraclub.com.br/fito-paez/mariposa-tecknicolor/"
+    },
+    {
+      "pos": 566,
+      "title": "Campanas En La Noche",
+      "artist": "Los Tipitos",
+      "url": "https://www.cifraclub.com.br/los-tipitos/campanas-en-la-noche/"
+    },
+    {
+      "pos": 567,
+      "title": "Meus Bons Amigos",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/meus-bons-amigos/"
+    },
+    {
+      "pos": 568,
+      "title": "Gatinha Comunista",
+      "artist": "Vitroles",
+      "url": "https://www.cifraclub.com.br/vitroles/gatinha-comunista/"
+    },
+    {
+      "pos": 569,
+      "title": "No Se Va",
+      "artist": "Morat",
+      "url": "https://www.cifraclub.com.br/morat/no-se-va/"
+    },
+    {
+      "pos": 570,
+      "title": "Chau",
+      "artist": "No Te Va Gustar",
+      "url": "https://www.cifraclub.com.br/no-te-va-gustar/chau/"
+    },
+    {
+      "pos": 571,
+      "title": "Ciumes",
+      "artist": "VENERE VAI VENUS",
+      "url": "https://www.cifraclub.com.br/venere-vai-venus/ciumes/"
+    },
+    {
+      "pos": 572,
+      "title": "Yellow Submarine",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/yellow-submarine/"
+    },
+    {
+      "pos": 573,
+      "title": "Puro Êxtase",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/puro-extase/"
+    },
+    {
+      "pos": 574,
+      "title": "O Girassol",
+      "artist": "Ira!",
+      "url": "https://www.cifraclub.com.br/ira/o-girassol/"
+    },
+    {
+      "pos": 575,
+      "title": "The Kids Aren't Alright",
+      "artist": "The Offspring",
+      "url": "https://www.cifraclub.com.br/offspring/the-kids-arent-alright/"
+    },
+    {
+      "pos": 576,
+      "title": "Mariposa Traicionera",
+      "artist": "Maná",
+      "url": "https://www.cifraclub.com.br/mana/mariposa-traicionera/"
+    },
+    {
+      "pos": 577,
+      "title": "Holiday",
+      "artist": "Green Day",
+      "url": "https://www.cifraclub.com.br/green-day/holiday/"
+    },
+    {
+      "pos": 578,
+      "title": "Misunderstood",
+      "artist": "Bon Jovi",
+      "url": "https://www.cifraclub.com.br/bon-jovi/misunderstood/"
+    },
+    {
+      "pos": 579,
+      "title": "Pet Sematary",
+      "artist": "Ramones",
+      "url": "https://www.cifraclub.com.br/ramones/pet-sematary/"
+    },
+    {
+      "pos": 580,
+      "title": "So far away",
+      "artist": "Dire Straits",
+      "url": "https://www.cifraclub.com.br/dire-straits/so-far-away/"
+    },
+    {
+      "pos": 581,
+      "title": "Ciúme",
+      "artist": "Ultraje a Rigor",
+      "url": "https://www.cifraclub.com.br/ultraje-a-rigor/ciume/"
+    },
+    {
+      "pos": 582,
+      "title": "Dogs",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/dogs/"
+    },
+    {
+      "pos": 583,
+      "title": "Amanhã Ou Depois",
+      "artist": "Nenhum de Nós",
+      "url": "https://www.cifraclub.com.br/nenhum-de-nos/amanha-ou-depois/"
+    },
+    {
+      "pos": 584,
+      "title": "Slide Away",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/slide-away/"
+    },
+    {
+      "pos": 585,
+      "title": "Alagados",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/alagados/"
+    },
+    {
+      "pos": 586,
+      "title": "Ela Disse Adeus",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/ela-disse-adeus/"
+    },
+    {
+      "pos": 587,
+      "title": "Sociedade Alternativa",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/sociedade-alternativa/"
+    },
+    {
+      "pos": 588,
+      "title": "21 Guns",
+      "artist": "Green Day",
+      "url": "https://www.cifraclub.com.br/green-day/21-guns/"
+    },
+    {
+      "pos": 589,
+      "title": "Aonde Está Deus?",
+      "artist": "Mauro Henrique",
+      "url": "https://www.cifraclub.com.br/mauro-henrique/aonde-esta-deus/"
+    },
+    {
+      "pos": 590,
+      "title": "Quem tem coragem não finge",
+      "artist": "Rodox",
+      "url": "https://www.cifraclub.com.br/rodox/quem-tem-coragem-nao-finge/"
+    },
+    {
+      "pos": 591,
+      "title": "Pose",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/pose-acustico-mtv/"
+    },
+    {
+      "pos": 592,
+      "title": "Encontrar Alguém",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/encontrar-alguem/"
+    },
+    {
+      "pos": 593,
+      "title": "All out of love",
+      "artist": "Air Supply",
+      "url": "https://www.cifraclub.com.br/air-supply/all-out-of-love/"
+    },
+    {
+      "pos": 594,
+      "title": "Amores Imperfeitos",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/amores-imperfeitos/"
+    },
+    {
+      "pos": 595,
+      "title": "Verte de Cerca",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/verte-de-cerca/"
+    },
+    {
+      "pos": 596,
+      "title": "Alvorada Voraz",
+      "artist": "RPM",
+      "url": "https://www.cifraclub.com.br/rpm/alvorada-voraz/"
+    },
+    {
+      "pos": 597,
+      "title": "Fixação",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/fixacao/"
+    },
+    {
+      "pos": 598,
+      "title": "Papo Reto",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/papo-reto/"
+    },
+    {
+      "pos": 599,
+      "title": "Negro Amor",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/negro-amor/"
+    },
+    {
+      "pos": 600,
+      "title": "Blues da Piedade",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/blues-da-piedade/"
+    },
+    {
+      "pos": 601,
+      "title": "Sin Documentos",
+      "artist": "Los Rodríguez",
+      "url": "https://www.cifraclub.com.br/los-rodriguez/sin-documentos/"
+    },
+    {
+      "pos": 602,
+      "title": "El Trato",
+      "artist": "Cruzando El Charco",
+      "url": "https://www.cifraclub.com.br/cruzando-el-charco/el-trato/"
+    },
+    {
+      "pos": 603,
+      "title": "Cuando Pase El Temblor",
+      "artist": "Soda Stereo",
+      "url": "https://www.cifraclub.com.br/soda-stereo/cuando-pase-el-temblor/"
+    },
+    {
+      "pos": 604,
+      "title": "Mais Uma Vez",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/mais-uma-vez/"
+    },
+    {
+      "pos": 605,
+      "title": "Friends",
+      "artist": "Chase Atlantic",
+      "url": "https://www.cifraclub.com.br/chase-atlantic/friends/"
+    },
+    {
+      "pos": 606,
+      "title": "Sailing",
+      "artist": "Rod Stewart",
+      "url": "https://www.cifraclub.com.br/rod-stewart/sailing/"
+    },
+    {
+      "pos": 607,
+      "title": "Maior Abandonado",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/maior-abandonado/"
+    },
+    {
+      "pos": 608,
+      "title": "Vida Real",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/vida-real/"
+    },
+    {
+      "pos": 609,
+      "title": "El Rey",
+      "artist": "Intoxicados",
+      "url": "https://www.cifraclub.com.br/intoxicados/el-rey/"
+    },
+    {
+      "pos": 610,
+      "title": "Por La Boca Vive El Pez",
+      "artist": "Fito &amp; Fitipaldis",
+      "url": "https://www.cifraclub.com.br/fito-fitipaldis/por-la-boca-vive-el-pez/"
+    },
+    {
+      "pos": 611,
+      "title": "Todo Joelho Se Dobrará",
+      "artist": "N.d.a",
+      "url": "https://www.cifraclub.com.br/nda/todo-joelho-se-dobrara/"
+    },
+    {
+      "pos": 612,
+      "title": "Te Vi Venir",
+      "artist": "Sin Bandera",
+      "url": "https://www.cifraclub.com.br/sin-bandera/te-vi-venir/"
+    },
+    {
+      "pos": 613,
+      "title": "Mr. Jones",
+      "artist": "Counting Crows",
+      "url": "https://www.cifraclub.com.br/counting-crows/mr-jones/"
+    },
+    {
+      "pos": 614,
+      "title": "No Tengo Ganas",
+      "artist": "Intoxicados",
+      "url": "https://www.cifraclub.com.br/intoxicados/no-tengo-ganas/"
+    },
+    {
+      "pos": 615,
+      "title": "Hey Joe",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/hey-joe/"
+    },
+    {
+      "pos": 616,
+      "title": "Esta Saliendo El Sol",
+      "artist": "Intoxicados",
+      "url": "https://www.cifraclub.com.br/intoxicados/esta-saliendo-el-sol/"
+    },
+    {
+      "pos": 617,
+      "title": "Inconsciente Colectivo",
+      "artist": "Charly García",
+      "url": "https://www.cifraclub.com.br/charly-garcia/inconciente-colectivo/"
+    },
+    {
+      "pos": 618,
+      "title": "Lanterna Dos Afogados",
+      "artist": "Cássia Eller",
+      "url": "https://www.cifraclub.com.br/cassia-eller/lanterna-dos-afogados/"
+    },
+    {
+      "pos": 619,
+      "title": "Depois de Nós",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/depois-de-nos/"
+    },
+    {
+      "pos": 620,
+      "title": "Amor Con Hielo",
+      "artist": "Morat",
+      "url": "https://www.cifraclub.com.br/morat/amor-con-hielo/"
+    },
+    {
+      "pos": 621,
+      "title": "Vine hasta aqui",
+      "artist": "Los Piojos",
+      "url": "https://www.cifraclub.com.br/los-piojos/vine-hasta-aqui/"
+    },
+    {
+      "pos": 622,
+      "title": "Muchacha Ojos de Papel",
+      "artist": "Luis Alberto Spinetta",
+      "url": "https://www.cifraclub.com.br/luis-alberto-spinetta/muchacha-ojos-de-papel/"
+    },
+    {
+      "pos": 623,
+      "title": "One Horse Town",
+      "artist": "Blackberry Smoke",
+      "url": "https://www.cifraclub.com.br/blackberry-smoke/one-horse-town/"
+    },
+    {
+      "pos": 624,
+      "title": "Estranged",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/estranged/"
+    },
+    {
+      "pos": 625,
+      "title": "Fortunate Son",
+      "artist": "Creedence Clearwater Revival",
+      "url": "https://www.cifraclub.com.br/creedence-clearwater-revival/fortunate-son/"
+    },
+    {
+      "pos": 626,
+      "title": "Mientes Tan Bien",
+      "artist": "Sin Bandera",
+      "url": "https://www.cifraclub.com.br/sin-bandera/mientes-tan-bien/"
+    },
+    {
+      "pos": 627,
+      "title": "Love Me Tender",
+      "artist": "Elvis Presley",
+      "url": "https://www.cifraclub.com.br/elvis-presley/love-me-tender/"
+    },
+    {
+      "pos": 628,
+      "title": "We Will Rock You",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/we-will-rock-you/"
+    },
+    {
+      "pos": 629,
+      "title": "Still Into You",
+      "artist": "Paramore",
+      "url": "https://www.cifraclub.com.br/paramore/still-into-you/"
+    },
+    {
+      "pos": 630,
+      "title": "Onde Estiver",
+      "artist": "NX Zero",
+      "url": "https://www.cifraclub.com.br/nx-zero/onde-estiver/"
+    },
+    {
+      "pos": 631,
+      "title": "Grand' Hotel",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/grand-hotel/"
+    },
+    {
+      "pos": 632,
+      "title": "Adventure Of A Lifetime",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/adventure-of-a-lifetime/"
+    },
+    {
+      "pos": 633,
+      "title": "Sinceramente",
+      "artist": "Cachorro Grande",
+      "url": "https://www.cifraclub.com.br/cachorro-grande/sinceramente/"
+    },
+    {
+      "pos": 634,
+      "title": "Photograph",
+      "artist": "Nickelback",
+      "url": "https://www.cifraclub.com.br/nickelback/photograph/"
+    },
+    {
+      "pos": 635,
+      "title": "Aprender a Quererte",
+      "artist": "Morat",
+      "url": "https://www.cifraclub.com.br/morat/aprender-a-quererte/"
+    },
+    {
+      "pos": 636,
+      "title": "Algo Contigo",
+      "artist": "Vicentico",
+      "url": "https://www.cifraclub.com.br/vicentico/algo-contigo/"
+    },
+    {
+      "pos": 637,
+      "title": "Perfeita Simetria",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/perfeita-simetria/"
+    },
+    {
+      "pos": 638,
+      "title": "Porto Alegre",
+      "artist": "Fresno",
+      "url": "https://www.cifraclub.com.br/fresno/porto-alegre/"
+    },
+    {
+      "pos": 639,
+      "title": "Harvest Moon",
+      "artist": "Neil Young",
+      "url": "https://www.cifraclub.com.br/neil-young/harvest-moon/"
+    },
+    {
+      "pos": 640,
+      "title": "Paint it Black",
+      "artist": "The Rolling Stones",
+      "url": "https://www.cifraclub.com.br/the-rolling-stones/paint-it-black/"
+    },
+    {
+      "pos": 641,
+      "title": "Save Me",
+      "artist": "Hanson",
+      "url": "https://www.cifraclub.com.br/hanson/save-me/"
+    },
+    {
+      "pos": 642,
+      "title": "Sugar",
+      "artist": "Maroon 5",
+      "url": "https://www.cifraclub.com.br/maroon-5/sugar/"
+    },
+    {
+      "pos": 643,
+      "title": "A Lenda",
+      "artist": "Roupa Nova",
+      "url": "https://www.cifraclub.com.br/roupa-nova/a-lenda/"
+    },
+    {
+      "pos": 644,
+      "title": "Day Tripper",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/day-tripper/"
+    },
+    {
+      "pos": 645,
+      "title": "Nosso Deus",
+      "artist": "Gui Rebustini",
+      "url": "https://www.cifraclub.com.br/gui-rebustini/nosso-deus/"
+    },
+    {
+      "pos": 646,
+      "title": "Through The Glass",
+      "artist": "Stone Sour",
+      "url": "https://www.cifraclub.com.br/stone-sour/through-the-glass/"
+    },
+    {
+      "pos": 647,
+      "title": "Como Vovó Já Dizia",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/como-vovo-ja-me-dizia/"
+    },
+    {
+      "pos": 648,
+      "title": "Só Por Hoje",
+      "artist": "Detonautas",
+      "url": "https://www.cifraclub.com.br/detonautas/so-por-hoje/"
+    },
+    {
+      "pos": 649,
+      "title": "People Are Strange",
+      "artist": "The Doors",
+      "url": "https://www.cifraclub.com.br/the-doors/people-are-strange/"
+    },
+    {
+      "pos": 650,
+      "title": "One Of Us",
+      "artist": "Joan Osborne",
+      "url": "https://www.cifraclub.com.br/joan-osborne/one-of-us/"
+    },
+    {
+      "pos": 651,
+      "title": "Vivo",
+      "artist": "Gustavo Cerati",
+      "url": "https://www.cifraclub.com.br/gustavo-cerati/vivo/"
+    },
+    {
+      "pos": 652,
+      "title": "Juntos a La Par",
+      "artist": "Pappo",
+      "url": "https://www.cifraclub.com.br/pappo/juntos-la-par/"
+    },
+    {
+      "pos": 653,
+      "title": "Puteiro Em João Pessoa",
+      "artist": "Raimundos",
+      "url": "https://www.cifraclub.com.br/raimundos/puteiro-em-joao-pessoa/"
+    },
+    {
+      "pos": 654,
+      "title": "Who'll Stop The Rain",
+      "artist": "Creedence Clearwater Revival",
+      "url": "https://www.cifraclub.com.br/creedence-clearwater-revival/who-ll-stop-the-rain/"
+    },
+    {
+      "pos": 655,
+      "title": "Tendo a Lua",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/tendo-lua/"
+    },
+    {
+      "pos": 656,
+      "title": "Eternal Flame",
+      "artist": "The Bangles",
+      "url": "https://www.cifraclub.com.br/the-bangles/eternal-flame/"
+    },
+    {
+      "pos": 657,
+      "title": "Married With Children",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/married-with-children/"
+    },
+    {
+      "pos": 658,
+      "title": "All I Wanted",
+      "artist": "Paramore",
+      "url": "https://www.cifraclub.com.br/paramore/all-wanted/"
+    },
+    {
+      "pos": 659,
+      "title": "Walk",
+      "artist": "Foo Fighters",
+      "url": "https://www.cifraclub.com.br/foo-fighters/walk/"
+    },
+    {
+      "pos": 660,
+      "title": "Jardins da Babilônia",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/jardins-da-babilonia/"
+    },
+    {
+      "pos": 661,
+      "title": "Heroes",
+      "artist": "David Bowie",
+      "url": "https://www.cifraclub.com.br/david-bowie/heroes/"
+    },
+    {
+      "pos": 662,
+      "title": "Cryin'",
+      "artist": "Aerosmith",
+      "url": "https://www.cifraclub.com.br/aerosmith/cryin/"
+    },
+    {
+      "pos": 663,
+      "title": "Take Me Out",
+      "artist": "Franz Ferdinand",
+      "url": "https://www.cifraclub.com.br/franz-ferdinand/take-me-out/"
+    },
+    {
+      "pos": 664,
+      "title": "Por Que a Gente É Assim?",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/por-que-gente-assim/"
+    },
+    {
+      "pos": 665,
+      "title": "Mirenla",
+      "artist": "Ciro y los Persas",
+      "url": "https://www.cifraclub.com.br/ciro-los-persas/mirenla/"
+    },
+    {
+      "pos": 666,
+      "title": "Forever",
+      "artist": "KISS",
+      "url": "https://www.cifraclub.com.br/kiss/forever/"
+    },
+    {
+      "pos": 667,
+      "title": "Porto Sentido",
+      "artist": "Rui Veloso",
+      "url": "https://www.cifraclub.com.br/rui-veloso/porto-sentido/"
+    },
+    {
+      "pos": 668,
+      "title": "Me Odeie",
+      "artist": "Reação Em Cadeia",
+      "url": "https://www.cifraclub.com.br/reacao-em-cadeia/me-odeie/"
+    },
+    {
+      "pos": 669,
+      "title": "Borracho Y Loco",
+      "artist": "Vera Loca",
+      "url": "https://www.cifraclub.com.br/vera-loca/borracho-loco/"
+    },
+    {
+      "pos": 670,
+      "title": "Snuff",
+      "artist": "Corey Taylor",
+      "url": "https://www.cifraclub.com.br/corey-taylor/snuff/"
+    },
+    {
+      "pos": 671,
+      "title": "A vida não presta",
+      "artist": "Leo Jaime",
+      "url": "https://www.cifraclub.com.br/leo-jaime/a-vida-nao-presta/"
+    },
+    {
+      "pos": 672,
+      "title": "Brilho",
+      "artist": "HUNTR/X",
+      "url": "https://www.cifraclub.com.br/huntrx/brilho/"
+    },
+    {
+      "pos": 673,
+      "title": "Carrie",
+      "artist": "Europe",
+      "url": "https://www.cifraclub.com.br/europe/carrie/"
+    },
+    {
+      "pos": 674,
+      "title": "Two Of Us",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/two-of-us/"
+    },
+    {
+      "pos": 675,
+      "title": "Lago En El Cielo",
+      "artist": "Gustavo Cerati",
+      "url": "https://www.cifraclub.com.br/gustavo-cerati/lago-en-el-cielo/"
+    },
+    {
+      "pos": 676,
+      "title": "Nobody's Home",
+      "artist": "Avril Lavigne",
+      "url": "https://www.cifraclub.com.br/avril-lavigne/nobodys-home/"
+    },
+    {
+      "pos": 677,
+      "title": "Poema",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/poema/"
+    },
+    {
+      "pos": 678,
+      "title": "Money",
+      "artist": "Pink Floyd",
+      "url": "https://www.cifraclub.com.br/pink-floyd/money/"
+    },
+    {
+      "pos": 679,
+      "title": "Pensando Em Você",
+      "artist": "Pimentas do Reino",
+      "url": "https://www.cifraclub.com.br/pimentas-do-reino/pensando-em-voce/"
+    },
+    {
+      "pos": 680,
+      "title": "Broken",
+      "artist": "Seether",
+      "url": "https://www.cifraclub.com.br/seether/broken/"
+    },
+    {
+      "pos": 681,
+      "title": "9 de Julio",
+      "artist": "Callejeros",
+      "url": "https://www.cifraclub.com.br/callejeros/9-de-julio/"
+    },
+    {
+      "pos": 682,
+      "title": "No More Tears",
+      "artist": "Ozzy Osbourne",
+      "url": "https://www.cifraclub.com.br/ozzy-osbourne/no-more-tears/"
+    },
+    {
+      "pos": 683,
+      "title": "Tão Bem",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/tao-bem/"
+    },
+    {
+      "pos": 684,
+      "title": "Mariposas",
+      "artist": "Los Enanitos Verdes",
+      "url": "https://www.cifraclub.com.br/enanitos-verdes/mariposas/"
+    },
+    {
+      "pos": 685,
+      "title": "Crazy",
+      "artist": "Aerosmith",
+      "url": "https://www.cifraclub.com.br/aerosmith/crazy/"
+    },
+    {
+      "pos": 686,
+      "title": "Dezesseis",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/dezesseis/"
+    },
+    {
+      "pos": 687,
+      "title": "Temos Que Pegar",
+      "artist": "Pokémon",
+      "url": "https://www.cifraclub.com.br/pokemon/temos-que-pegar/"
+    },
+    {
+      "pos": 688,
+      "title": "Un Poco De Amor Francés",
+      "artist": "Patricio Rey y Sus Redonditos de Ricota",
+      "url": "https://www.cifraclub.com.br/los-redonditos-de-ricota/un-poco-de-amor-frances/"
+    },
+    {
+      "pos": 689,
+      "title": "She Loves You",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/she-loves-you/"
+    },
+    {
+      "pos": 690,
+      "title": "Radio Ga Ga",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/radio-ga-ga/"
+    },
+    {
+      "pos": 691,
+      "title": "Balada do Amor Inabalável",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/balada-do-amor-inabalavel/"
+    },
+    {
+      "pos": 692,
+      "title": "Chasing Cars",
+      "artist": "Snow Patrol",
+      "url": "https://www.cifraclub.com.br/snow-patrol/chasing-cars/"
+    },
+    {
+      "pos": 693,
+      "title": "Get Back",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/get-back/"
+    },
+    {
+      "pos": 694,
+      "title": "Summer of '69",
+      "artist": "Bryan Adams",
+      "url": "https://www.cifraclub.com.br/bryan-adams/summer-of-69/"
+    },
+    {
+      "pos": 695,
+      "title": "Daqui Só Se Leva o Amor",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/daqui-so-se-leva-o-amor/"
+    },
+    {
+      "pos": 696,
+      "title": "Tudo por Nada",
+      "artist": "Paulo Ricardo",
+      "url": "https://www.cifraclub.com.br/paulo-ricardo/tudo-por-nada/"
+    },
+    {
+      "pos": 697,
+      "title": "Born To Be Wild",
+      "artist": "Steppenwolf",
+      "url": "https://www.cifraclub.com.br/steppenwolf/born-to-be-wild/"
+    },
+    {
+      "pos": 698,
+      "title": "Codinome Beija-Flor",
+      "artist": "Barão Vermelho",
+      "url": "https://www.cifraclub.com.br/barao-vermelho/codinome-beija-flor/"
+    },
+    {
+      "pos": 699,
+      "title": "Três Lados",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/tres-lados/"
+    },
+    {
+      "pos": 700,
+      "title": "De Repente, Califórnia",
+      "artist": "Lulu Santos",
+      "url": "https://www.cifraclub.com.br/lulu-santos/de-repente-california/"
+    },
+    {
+      "pos": 701,
+      "title": "Sobre o Tempo",
+      "artist": "Nenhum de Nós",
+      "url": "https://www.cifraclub.com.br/nenhum-de-nos/sobre-tempo/"
+    },
+    {
+      "pos": 702,
+      "title": "Eu Tive Um Sonho",
+      "artist": "Kid Abelha",
+      "url": "https://www.cifraclub.com.br/kid-abelha/eu-tive-um-sonho/"
+    },
+    {
+      "pos": 703,
+      "title": "Perdido",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/perdido/"
+    },
+    {
+      "pos": 704,
+      "title": "Matemática",
+      "artist": "Restart",
+      "url": "https://www.cifraclub.com.br/restart/matematica/"
+    },
+    {
+      "pos": 705,
+      "title": "Desde Quando Você Se Foi",
+      "artist": "Fresno",
+      "url": "https://www.cifraclub.com.br/fresno/desde-quando-voce-se-foi/"
+    },
+    {
+      "pos": 706,
+      "title": "You Shook Me All Night Long",
+      "artist": "AC/DC",
+      "url": "https://www.cifraclub.com.br/ac-dc/you-shook-me-all-night-long/"
+    },
+    {
+      "pos": 707,
+      "title": "Don't You Forget About Me",
+      "artist": "Simple Minds",
+      "url": "https://www.cifraclub.com.br/simple-minds/dont-you-forget-about-me/"
+    },
+    {
+      "pos": 708,
+      "title": "Sunday Bloody Sunday",
+      "artist": "U2",
+      "url": "https://www.cifraclub.com.br/u2/sunday-bloody-sunday/"
+    },
+    {
+      "pos": 709,
+      "title": "Si Te Vas...",
+      "artist": "Extremoduro",
+      "url": "https://www.cifraclub.com.br/extremoduro/si-te-vas/"
+    },
+    {
+      "pos": 710,
+      "title": "Selim",
+      "artist": "Raimundos",
+      "url": "https://www.cifraclub.com.br/raimundos/selim/"
+    },
+    {
+      "pos": 711,
+      "title": "Garotos",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/garotos/"
+    },
+    {
+      "pos": 712,
+      "title": "Supersonic",
+      "artist": "Oasis",
+      "url": "https://www.cifraclub.com.br/oasis/supersonic/"
+    },
+    {
+      "pos": 713,
+      "title": "Dentro de Um Abraço",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/dentro-de-um-abraco/"
+    },
+    {
+      "pos": 714,
+      "title": "En Privado",
+      "artist": "Babasónicos",
+      "url": "https://www.cifraclub.com.br/babasonicos/en-privado/"
+    },
+    {
+      "pos": 715,
+      "title": "Olhos Vermelhos",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/olhos-vermelhos/"
+    },
+    {
+      "pos": 716,
+      "title": "O Vento",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/o-vento/"
+    },
+    {
+      "pos": 717,
+      "title": "Daughters",
+      "artist": "John Mayer",
+      "url": "https://www.cifraclub.com.br/john-mayer/daughters/"
+    },
+    {
+      "pos": 718,
+      "title": "Vinte e Nove",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/vinte-nove/"
+    },
+    {
+      "pos": 719,
+      "title": "Esquecimento",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/esquecimento/"
+    },
+    {
+      "pos": 720,
+      "title": "Nothing Compares 2 U",
+      "artist": "Chris Cornell",
+      "url": "https://www.cifraclub.com.br/chris-cornell/nothing-compares-2-u/"
+    },
+    {
+      "pos": 721,
+      "title": "Try",
+      "artist": "P!nk",
+      "url": "https://www.cifraclub.com.br/pink/try/"
+    },
+    {
+      "pos": 722,
+      "title": "Em Teus Braços",
+      "artist": "Mauro Henrique",
+      "url": "https://www.cifraclub.com.br/mauro-henrique/em-teus-bracos/"
+    },
+    {
+      "pos": 723,
+      "title": "Ironic",
+      "artist": "Alanis Morissette",
+      "url": "https://www.cifraclub.com.br/alanis-morissette/ironic/"
+    },
+    {
+      "pos": 724,
+      "title": "20 Eyes",
+      "artist": "Misfits",
+      "url": "https://www.cifraclub.com.br/misfits/20-eyes/"
+    },
+    {
+      "pos": 725,
+      "title": "Qué es Dios?",
+      "artist": "Las Pastillas del Abuelo",
+      "url": "https://www.cifraclub.com.br/las-pastillas-del-abuelo/que-es-dios/"
+    },
+    {
+      "pos": 726,
+      "title": "Dunas",
+      "artist": "GNR",
+      "url": "https://www.cifraclub.com.br/gnr-musicas/dunas/"
+    },
+    {
+      "pos": 727,
+      "title": "Un Vestido Y Un Amor",
+      "artist": "Fito Paez",
+      "url": "https://www.cifraclub.com.br/fito-paez/un-vestido-un-amor/"
+    },
+    {
+      "pos": 728,
+      "title": "Bois Don't Cry",
+      "artist": "Mamonas Assassinas",
+      "url": "https://www.cifraclub.com.br/mamonas-assassinas/bois-dont-cry/"
+    },
+    {
+      "pos": 729,
+      "title": "Vital e Sua Moto",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/vital-sua-moto/"
+    },
+    {
+      "pos": 730,
+      "title": "A Cruz e a Espada",
+      "artist": "Paulo Ricardo",
+      "url": "https://www.cifraclub.com.br/paulo-ricardo/a-cruz-a-espada/"
+    },
+    {
+      "pos": 731,
+      "title": "Sentimento",
+      "artist": "O Rappa",
+      "url": "https://www.cifraclub.com.br/o-rappa/sentimento/"
+    },
+    {
+      "pos": 732,
+      "title": "A Thousand Miles",
+      "artist": "Vanessa Carlton",
+      "url": "https://www.cifraclub.com.br/vanessa-carlton/a-thousand-miles/"
+    },
+    {
+      "pos": 733,
+      "title": "Blitzkrieg Bop",
+      "artist": "Ramones",
+      "url": "https://www.cifraclub.com.br/ramones/blitzkrieg-bop-7419/"
+    },
+    {
+      "pos": 734,
+      "title": "Todas As Noites",
+      "artist": "Capital Inicial",
+      "url": "https://www.cifraclub.com.br/capital-inicial/todas-as-noites/"
+    },
+    {
+      "pos": 735,
+      "title": "Lucy In The Sky With Diamonds",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/lucy-in-the-sky-with-diamonds/"
+    },
+    {
+      "pos": 736,
+      "title": "While My Guitar Gently Weeps",
+      "artist": "George Harrison",
+      "url": "https://www.cifraclub.com.br/george-harrison/while-my-guitar-gently-weeps/"
+    },
+    {
+      "pos": 737,
+      "title": "In My Place",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/in-my-place/"
+    },
+    {
+      "pos": 738,
+      "title": "Clara",
+      "artist": "No Te Va Gustar",
+      "url": "https://www.cifraclub.com.br/no-te-va-gustar/clara/"
+    },
+    {
+      "pos": 739,
+      "title": "Zafar",
+      "artist": "La Vela Puerca",
+      "url": "https://www.cifraclub.com.br/la-vela-puerca/zafar/"
+    },
+    {
+      "pos": 740,
+      "title": "Crimenes Perfectos",
+      "artist": "Andrés Calamaro",
+      "url": "https://www.cifraclub.com.br/andres-calamaro/crimenes-perfectos/"
+    },
+    {
+      "pos": 741,
+      "title": "Menina Estranha",
+      "artist": "Restart",
+      "url": "https://www.cifraclub.com.br/restart/menina-estranha/"
+    },
+    {
+      "pos": 742,
+      "title": "Amores Lejanos",
+      "artist": "Los Enanitos Verdes",
+      "url": "https://www.cifraclub.com.br/enanitos-verdes/amores-lejanos/"
+    },
+    {
+      "pos": 743,
+      "title": "Ticket To Ride",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/ticket-to-ride/"
+    },
+    {
+      "pos": 744,
+      "title": "O Mundo Anda Tão Complicado",
+      "artist": "Legião Urbana",
+      "url": "https://www.cifraclub.com.br/legiao-urbana/o-mundo-anda-tao-complicado/"
+    },
+    {
+      "pos": 745,
+      "title": "Sapato 36",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/sapato-36/"
+    },
+    {
+      "pos": 746,
+      "title": "Vem Ser Minha",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/vem-ser-minha/"
+    },
+    {
+      "pos": 747,
+      "title": "All The Small Things",
+      "artist": "blink-182",
+      "url": "https://www.cifraclub.com.br/blink-182/all-the-small-things/"
+    },
+    {
+      "pos": 748,
+      "title": "Promesas Sobre El Bidet",
+      "artist": "Charly García",
+      "url": "https://www.cifraclub.com.br/charly-garcia/promesas-sobre-el-bidet/"
+    },
+    {
+      "pos": 749,
+      "title": "Diga Parte 2",
+      "artist": "Fresno",
+      "url": "https://www.cifraclub.com.br/fresno/diga-parte-2/"
+    },
+    {
+      "pos": 750,
+      "title": "Stuck in a Moment You Can't Get Out Of",
+      "artist": "U2",
+      "url": "https://www.cifraclub.com.br/u2/stuck-in-moment-you-cant-get-out-of/"
+    },
+    {
+      "pos": 751,
+      "title": "For No One",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/for-no-one-/"
+    },
+    {
+      "pos": 752,
+      "title": "Mi Gin Tonic",
+      "artist": "Andrés Calamaro",
+      "url": "https://www.cifraclub.com.br/andres-calamaro/mi-gin-tonic/"
+    },
+    {
+      "pos": 753,
+      "title": "Nowhere Man",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/nowhere-man/"
+    },
+    {
+      "pos": 754,
+      "title": "Stayin' Alive",
+      "artist": "Bee Gees",
+      "url": "https://www.cifraclub.com.br/bee-gees/stayin-alive/"
+    },
+    {
+      "pos": 755,
+      "title": "Walk Of Life",
+      "artist": "Dire Straits",
+      "url": "https://www.cifraclub.com.br/dire-straits/walk-of-life/"
+    },
+    {
+      "pos": 756,
+      "title": "Va a Ser Difícil Olvidar",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/va-a-ser-dificil-olvidar/"
+    },
+    {
+      "pos": 757,
+      "title": "Esa Estrella Era Mi Lujo",
+      "artist": "Patricio Rey y Sus Redonditos de Ricota",
+      "url": "https://www.cifraclub.com.br/los-redonditos-de-ricota/esa-estrella-era-mi-lujo/"
+    },
+    {
+      "pos": 758,
+      "title": "El Sensei",
+      "artist": "Las Pastillas del Abuelo",
+      "url": "https://www.cifraclub.com.br/las-pastillas-del-abuelo/el-sensei/"
+    },
+    {
+      "pos": 759,
+      "title": "Será",
+      "artist": "Las Pelotas",
+      "url": "https://www.cifraclub.com.br/las-pelotas/sera/"
+    },
+    {
+      "pos": 760,
+      "title": "Uma Carta",
+      "artist": "LS Jack",
+      "url": "https://www.cifraclub.com.br/ls-jack/uma-carta/"
+    },
+    {
+      "pos": 761,
+      "title": "Asuntos Pendientes",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/asuntos-pendientes/"
+    },
+    {
+      "pos": 762,
+      "title": "I Remember You",
+      "artist": "Skid Row",
+      "url": "https://www.cifraclub.com.br/skid-row/i-remember-you/"
+    },
+    {
+      "pos": 763,
+      "title": "Quinta-Feira",
+      "artist": "Charlie Brown Jr.",
+      "url": "https://www.cifraclub.com.br/charlie-brown-jr/quinta-feira/"
+    },
+    {
+      "pos": 764,
+      "title": "Otoño del 82",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/otono-del-82/"
+    },
+    {
+      "pos": 765,
+      "title": "Como Te Atreves",
+      "artist": "Morat",
+      "url": "https://www.cifraclub.com.br/morat/como-te-atreves/"
+    },
+    {
+      "pos": 766,
+      "title": "Ob-La-Di, Ob-La-Da",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/o-bla-di-o-bla-da/"
+    },
+    {
+      "pos": 767,
+      "title": "Poison Heart",
+      "artist": "Ramones",
+      "url": "https://www.cifraclub.com.br/ramones/poison-heart/"
+    },
+    {
+      "pos": 768,
+      "title": "Em Plena Lua de Mel",
+      "artist": "Pedra Letícia",
+      "url": "https://www.cifraclub.com.br/pedra-leticia/em-plena-lua-de-mel/"
+    },
+    {
+      "pos": 769,
+      "title": "Baby I Love Your Way",
+      "artist": "Peter Frampton",
+      "url": "https://www.cifraclub.com.br/peter-frampton/baby-love-your-way/"
+    },
+    {
+      "pos": 770,
+      "title": "Todo o Amor Que Houver Nessa Vida",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/todo-amor-que-houver-nessa-vida/"
+    },
+    {
+      "pos": 771,
+      "title": "Girl",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/girl/"
+    },
+    {
+      "pos": 772,
+      "title": "Free Fallin'",
+      "artist": "John Mayer",
+      "url": "https://www.cifraclub.com.br/john-mayer/free-fallin/"
+    },
+    {
+      "pos": 773,
+      "title": "Her Majesty",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/her-majesty/"
+    },
+    {
+      "pos": 774,
+      "title": "Used To Love Her",
+      "artist": "Guns N' Roses",
+      "url": "https://www.cifraclub.com.br/guns-n-roses/used-to-love-her/"
+    },
+    {
+      "pos": 775,
+      "title": "Por Quem Os Sinos Dobram",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/por-quem-sinos-dobram/"
+    },
+    {
+      "pos": 776,
+      "title": "Spaghetti Del Rock",
+      "artist": "Divididos",
+      "url": "https://www.cifraclub.com.br/divididos/spaghetti-del-rock/"
+    },
+    {
+      "pos": 777,
+      "title": "Lua Cheia",
+      "artist": "Papas da Língua",
+      "url": "https://www.cifraclub.com.br/papas-na-lingua/lua-cheia/"
+    },
+    {
+      "pos": 778,
+      "title": "Entra En Mi Vida",
+      "artist": "Sin Bandera",
+      "url": "https://www.cifraclub.com.br/sin-bandera/entra-en-mi-vida/"
+    },
+    {
+      "pos": 779,
+      "title": "Núcleo Base",
+      "artist": "Ira!",
+      "url": "https://www.cifraclub.com.br/ira/nucleo-base/"
+    },
+    {
+      "pos": 780,
+      "title": "Oye Mi Amor",
+      "artist": "Maná",
+      "url": "https://www.cifraclub.com.br/mana/oye-mi-amor/"
+    },
+    {
+      "pos": 781,
+      "title": "Sweet Dreams",
+      "artist": "Eurythmics",
+      "url": "https://www.cifraclub.com.br/eurythmics/sweet-dreams/"
+    },
+    {
+      "pos": 782,
+      "title": "Seguindo Estrelas",
+      "artist": "Os Paralamas do Sucesso",
+      "url": "https://www.cifraclub.com.br/os-paralamas-do-sucesso/seguindo-estrelas/"
+    },
+    {
+      "pos": 783,
+      "title": "Like Animals",
+      "artist": "BTS",
+      "url": "https://www.cifraclub.com.br/bangtan-boys/like-animals/"
+    },
+    {
+      "pos": 784,
+      "title": "Whole lotta love",
+      "artist": "Led Zeppelin",
+      "url": "https://www.cifraclub.com.br/led-zeppelin/whole-lotta-love/"
+    },
+    {
+      "pos": 785,
+      "title": "The Pretender",
+      "artist": "Foo Fighters",
+      "url": "https://www.cifraclub.com.br/foo-fighters/the-pretender/"
+    },
+    {
+      "pos": 786,
+      "title": "The Man Who Sold The World",
+      "artist": "David Bowie",
+      "url": "https://www.cifraclub.com.br/david-bowie/the-man-who-sold-the-world/"
+    },
+    {
+      "pos": 787,
+      "title": "Espero a Minha Vez",
+      "artist": "NX Zero",
+      "url": "https://www.cifraclub.com.br/nx-zero/espero-minha-vez/"
+    },
+    {
+      "pos": 788,
+      "title": "O Poeta Está Vivo",
+      "artist": "Frejat",
+      "url": "https://www.cifraclub.com.br/frejat/o-poeta-esta-vivo/"
+    },
+    {
+      "pos": 789,
+      "title": "Trouble",
+      "artist": "Coldplay",
+      "url": "https://www.cifraclub.com.br/coldplay/trouble/"
+    },
+    {
+      "pos": 790,
+      "title": "Foi Bom Esperar",
+      "artist": "Rodox",
+      "url": "https://www.cifraclub.com.br/rodox/foi-bom-esperar/"
+    },
+    {
+      "pos": 791,
+      "title": "É Uma Partida de Futebol",
+      "artist": "Skank",
+      "url": "https://www.cifraclub.com.br/skank/e-uma-partida-de-futebol/"
+    },
+    {
+      "pos": 792,
+      "title": "Making Love Out Of Nothing At All",
+      "artist": "Air Supply",
+      "url": "https://www.cifraclub.com.br/air-supply/making-love-out-of-nothing-at-all-2/"
+    },
+    {
+      "pos": 793,
+      "title": "Vem Andar Comigo",
+      "artist": "Jota Quest",
+      "url": "https://www.cifraclub.com.br/jota-quest/vem-andar-comigo/"
+    },
+    {
+      "pos": 794,
+      "title": "Todo Sigue Igual",
+      "artist": "Viejas Locas",
+      "url": "https://www.cifraclub.com.br/viejas-locas/todo-sigue-igual/"
+    },
+    {
+      "pos": 795,
+      "title": "Little Wing",
+      "artist": "Jimi Hendrix",
+      "url": "https://www.cifraclub.com.br/jimi-hendrix/little-wing/"
+    },
+    {
+      "pos": 796,
+      "title": "Aquela",
+      "artist": "Raimundos",
+      "url": "https://www.cifraclub.com.br/raimundos/aquela/"
+    },
+    {
+      "pos": 797,
+      "title": "Misery Business",
+      "artist": "Paramore",
+      "url": "https://www.cifraclub.com.br/paramore/misery-business/"
+    },
+    {
+      "pos": 798,
+      "title": "Louras Geladas",
+      "artist": "RPM",
+      "url": "https://www.cifraclub.com.br/rpm/louras-geladas/"
+    },
+    {
+      "pos": 799,
+      "title": "Pagu",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/pagu/"
+    },
+    {
+      "pos": 800,
+      "title": "Mutante",
+      "artist": "Rita Lee",
+      "url": "https://www.cifraclub.com.br/rita-lee/mutante/"
+    },
+    {
+      "pos": 801,
+      "title": "Norwegian  Wood",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/norwegian-wood/"
+    },
+    {
+      "pos": 802,
+      "title": "Cuchillos Guantanamera",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/cuchillos-guantanamera/"
+    },
+    {
+      "pos": 803,
+      "title": "The Show Must Go On",
+      "artist": "Queen",
+      "url": "https://www.cifraclub.com.br/queen/the-show-must-go-on/"
+    },
+    {
+      "pos": 804,
+      "title": "La Playa",
+      "artist": "La Oreja de Van Gogh",
+      "url": "https://www.cifraclub.com.br/la-oreja-de-van-gogh-musicas/la-playa/"
+    },
+    {
+      "pos": 805,
+      "title": "Preciso Dizer Que Eu Te Amo",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/preciso-dizer-que-te-amo/"
+    },
+    {
+      "pos": 806,
+      "title": "Um anjo",
+      "artist": "KLB",
+      "url": "https://www.cifraclub.com.br/klb/um-anjo/"
+    },
+    {
+      "pos": 807,
+      "title": "Like a Stone",
+      "artist": "Chris Cornell",
+      "url": "https://www.cifraclub.com.br/chris-cornell/like-a-stone/"
+    },
+    {
+      "pos": 808,
+      "title": "Binks' No Sake",
+      "artist": "One Piece",
+      "url": "https://www.cifraclub.com.br/one-piece/binks-no-sake/"
+    },
+    {
+      "pos": 809,
+      "title": "Todo Pasa",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/todo-pasa/"
+    },
+    {
+      "pos": 810,
+      "title": "Coisas do Coração",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/coisas-do-coracao/"
+    },
+    {
+      "pos": 811,
+      "title": "Vampi",
+      "artist": "Babasónicos",
+      "url": "https://www.cifraclub.com.br/babasonicos/vampi/"
+    },
+    {
+      "pos": 812,
+      "title": "Rock N' Roll All Nite",
+      "artist": "KISS",
+      "url": "https://www.cifraclub.com.br/kiss/rock-and-roll-all-nite/"
+    },
+    {
+      "pos": 813,
+      "title": "O Nosso Amor a Gente Inventa",
+      "artist": "Cazuza",
+      "url": "https://www.cifraclub.com.br/cazuza/o-nosso-amor-gente-inventa/"
+    },
+    {
+      "pos": 814,
+      "title": "Carta Aos Missionários",
+      "artist": "Uns e Outros",
+      "url": "https://www.cifraclub.com.br/uns-e-outros/carta-aos-missionarios/"
+    },
+    {
+      "pos": 815,
+      "title": "La Bamba",
+      "artist": "Los Lobos",
+      "url": "https://www.cifraclub.com.br/los-lobos/la-bamba/"
+    },
+    {
+      "pos": 816,
+      "title": "Casi Sin Pensar",
+      "artist": "Intoxicados",
+      "url": "https://www.cifraclub.com.br/intoxicados/casi-sin-pensar/"
+    },
+    {
+      "pos": 817,
+      "title": "Radio Blá",
+      "artist": "Lobão",
+      "url": "https://www.cifraclub.com.br/lobao/radio-bla/"
+    },
+    {
+      "pos": 818,
+      "title": "Aluga-se",
+      "artist": "Raul Seixas",
+      "url": "https://www.cifraclub.com.br/raul-seixas/aluga-se/"
+    },
+    {
+      "pos": 819,
+      "title": "All You Need Is Love",
+      "artist": "The Beatles",
+      "url": "https://www.cifraclub.com.br/the-beatles/all-you-need-is-love/"
+    },
+    {
+      "pos": 820,
+      "title": "Homem Primata",
+      "artist": "Titãs",
+      "url": "https://www.cifraclub.com.br/titas/homem-primata/"
+    },
+    {
+      "pos": 821,
+      "title": "Irme Lejos",
+      "artist": "AIRBAG",
+      "url": "https://www.cifraclub.com.br/airbag/irme-lejos/"
+    },
+    {
+      "pos": 822,
+      "title": "To Be With You",
+      "artist": "Mr. Big",
+      "url": "https://www.cifraclub.com.br/mr-big/to-be-with-you/"
+    },
+    {
+      "pos": 823,
+      "title": "My love",
+      "artist": "Paul McCartney",
+      "url": "https://www.cifraclub.com.br/paul-mccartney/my-love/"
+    },
+    {
+      "pos": 824,
+      "title": "Surfando Karmas &amp; Dna",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/surfando-karmas-dna/"
+    },
+    {
+      "pos": 825,
+      "title": "A Revolta Dos Dândis",
+      "artist": "Engenheiros do Hawaii",
+      "url": "https://www.cifraclub.com.br/engenheiros-do-hawaii/a-revolta-dos-dandis/"
+    },
+    {
+      "pos": 826,
+      "title": "La Muralla Verde",
+      "artist": "Los Enanitos Verdes",
+      "url": "https://www.cifraclub.com.br/enanitos-verdes/la-muralla-verde/"
+    },
+    {
+      "pos": 827,
+      "title": "O Amanhã Colorido",
+      "artist": "Cidadão Quem",
+      "url": "https://www.cifraclub.com.br/cidadao-quem/o-amanha-colorido/"
+    },
+    {
+      "pos": 828,
+      "title": "Carta",
+      "artist": "Toranja",
+      "url": "https://www.cifraclub.com.br/toranja/carta/"
+    }
+  ]
+}
